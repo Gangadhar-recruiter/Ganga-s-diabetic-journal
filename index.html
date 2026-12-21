@@ -289,6 +289,59 @@ tr:hover td{background:var(--hover-row)}
   .card{padding:14px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}
   .review-row{grid-template-columns:1fr}
 }
+/* ===== Smart Plate (meal analyzer) ===== */
+.toolbar-btns{display:flex;gap:8px;flex-wrap:wrap}
+.btn-plate{background:linear-gradient(135deg,#f97316,#ef4444);color:#fff;box-shadow:0 5px 14px rgba(239,68,68,.28)}
+.sp-modal{width:min(980px,100%)!important}
+.sp-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px}
+.sp-meta .field input,.sp-meta .field select,.sp-in{background:var(--input-bg);border:1px solid var(--input-border);color:var(--ink);border-radius:10px;padding:8px 10px;width:100%;font-size:13px}
+.sp-tabs{display:flex;gap:6px;background:var(--panel-alt);border:1px solid var(--line);border-radius:12px;padding:4px;margin-bottom:12px}
+.sp-tab{flex:1;border:0;background:transparent;color:var(--muted);font-weight:700;font-size:12.5px;padding:9px 8px;border-radius:9px}
+.sp-tab.on{background:var(--panel);color:var(--teal);box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.sp-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:14px;align-items:start}
+.sp-box{background:var(--panel-alt);border:1px solid var(--line);border-radius:14px;padding:12px}
+.sp-box h3{margin:0 0 8px;font-size:12.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px}
+.sp-drop{border:2px dashed var(--input-border);border-radius:14px;padding:18px;text-align:center;color:var(--muted);font-size:12.5px;cursor:pointer;background:var(--panel)}
+.sp-drop strong{display:block;color:var(--ink);font-size:14px;margin-bottom:3px}
+.sp-preview{max-width:100%;max-height:210px;border-radius:12px;display:none;margin:0 auto 8px}
+.sp-note{font-size:11px;color:var(--muted);line-height:1.5;margin-top:8px}
+.sp-status{font-size:12px;margin-top:8px;font-weight:650}
+.sp-chips{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px}
+.sp-chip{white-space:nowrap;border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:20px;padding:5px 11px;font-size:11.5px;font-weight:650}
+.sp-chip.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.sp-results{max-height:250px;overflow:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel);margin-top:8px}
+.sp-res{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;border-bottom:1px solid var(--line);cursor:pointer}
+.sp-res:last-child{border-bottom:0}.sp-res:hover{background:var(--hover-row)}
+.sp-res b{font-size:12.5px;display:block}.sp-res small{color:var(--muted);font-size:11px}
+.sp-add{border:0;background:var(--teal);color:#fff;width:28px;height:28px;border-radius:50%;font-size:17px;line-height:1;flex:none}
+.sp-combos{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.sp-combo{border:1px dashed var(--teal);background:var(--teal-soft);color:var(--teal);border-radius:10px;padding:6px 10px;font-size:11.5px;font-weight:700}
+.sp-row{display:grid;grid-template-columns:1fr auto;gap:6px 8px;padding:9px 10px;border:1px solid var(--line);background:var(--panel);border-radius:12px;margin-bottom:7px}
+.sp-row .nm{font-weight:700;font-size:12.5px}.sp-row .sub{font-size:11px;color:var(--muted)}
+.sp-row .ctl{display:flex;align-items:center;gap:6px;grid-column:1/3}
+.sp-row .ctl input{width:78px}.sp-row .ctl select{width:auto;max-width:150px}
+.sp-row .kc{font-weight:800;font-size:13px;text-align:right}
+.sp-x{border:0;background:var(--red-bg);color:var(--red-ink);border-radius:8px;width:28px;height:28px;font-size:15px;margin-left:auto}
+.sp-step{border:1px solid var(--line);background:var(--panel-alt);color:var(--ink);border-radius:8px;width:28px;height:28px;font-size:15px;font-weight:800}
+.sp-summary{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center}
+.sp-ring{position:relative;width:128px;height:128px}
+.sp-ring svg{transform:rotate(-90deg)}
+.sp-ring .mid{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.sp-ring .mid b{font-size:24px;line-height:1}.sp-ring .mid span{font-size:10.5px;color:var(--muted);font-weight:700}
+.sp-mac{display:grid;gap:7px}
+.sp-mac .m{font-size:11.5px}.sp-mac .top{display:flex;justify-content:space-between;font-weight:700;margin-bottom:3px}
+.sp-bar{height:7px;border-radius:5px;background:var(--line);overflow:hidden}.sp-bar i{display:block;height:100%;border-radius:5px}
+.sp-micros{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.sp-micro{background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:8px 9px}
+.sp-micro small{display:block;color:var(--muted);font-size:10.5px;font-weight:650}.sp-micro b{font-size:14px}.sp-micro em{font-style:normal;font-size:10.5px;color:var(--muted);margin-left:4px}
+.sp-ins{display:grid;gap:6px;margin-top:12px}
+.sp-i{font-size:11.8px;line-height:1.45;border-radius:10px;padding:8px 10px;font-weight:600}
+.sp-i.g{background:var(--green-bg);color:var(--green-ink)}.sp-i.a{background:var(--amber-bg);color:var(--amber-ink)}.sp-i.r{background:var(--red-bg);color:var(--red-ink)}
+.sp-empty{text-align:center;color:var(--muted);font-size:12.5px;padding:18px 8px}
+.sp-save{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:space-between;margin-top:14px}
+.sp-save label{font-size:12px;color:var(--muted);display:flex;gap:6px;align-items:center}
+@media(max-width:760px){.sp-grid{grid-template-columns:1fr}.sp-meta{grid-template-columns:1fr 1fr}.sp-micros{grid-template-columns:1fr 1fr}.sp-modal{padding:16px!important}}
+
 </style>
 </head>
 <body>
@@ -415,7 +468,7 @@ tr:hover td{background:var(--hover-row)}
 
 <section class="page" id="page-food">
   <p class="section-intro">Record each meal or food item with portion size, raw/cooked weight and nutritional macros.</p>
-  <div class="toolbar"><p id="count-food">Meals and nutrition history</p><button type="button" class="btn btn-primary" id="addFoodBtn">＋ Add food item</button></div>
+  <div class="toolbar"><p id="count-food">Meals and nutrition history</p><div class="toolbar-btns"><button type="button" class="btn btn-plate" id="plateBtn">🍽 Smart Plate</button><button type="button" class="btn btn-primary" id="addFoodBtn">＋ Add food item</button></div></div>
   <div class="table-wrap"><table><thead><tr><th>Date & Time</th><th>Meal</th><th>Food item</th><th>Quantity</th><th>Calories</th><th>Carbs</th><th>Protein</th><th>Fat</th><th>Fibre</th><th>Actions</th></tr></thead><tbody id="rows-food"></tbody></table></div>
 </section>
 
@@ -504,6 +557,64 @@ tr:hover td{background:var(--hover-row)}
   <div style="margin-top:4px;font-size:10.5px">Gangadhar's Diabetic Journal · Export Excel anytime to sync across laptop & mobile browsers</div>
 </footer>
 </main>
+</div>
+
+<!-- Smart Plate: meal analyzer -->
+<div class="modal-backdrop" id="spBackdrop">
+<div class="modal sp-modal">
+  <div class="modal-head"><h2>🍽 Smart Plate — meal nutrition analyzer</h2><button class="close" id="spClose" type="button">×</button></div>
+  <div class="sp-meta">
+    <div class="field"><label>Date</label><input type="date" id="spDate"></div>
+    <div class="field"><label>Time</label><input type="time" id="spTime"></div>
+    <div class="field"><label>Meal type</label><select id="spMeal"><option>Breakfast</option><option>Lunch</option><option>Dinner</option><option>Morning snack</option><option>Evening snack</option><option>Late-night snack</option><option>Beverage</option></select></div>
+  </div>
+  <div class="sp-tabs"><button type="button" class="sp-tab on" data-sptab="manual">✍ Build plate manually</button><button type="button" class="sp-tab" data-sptab="scan">📷 Scan a photo</button></div>
+  <div class="sp-grid">
+    <div>
+      <div id="spPanelScan" style="display:none" class="sp-box">
+        <h3>Scan your plate</h3>
+        <img id="spPreview" class="sp-preview" alt="">
+        <label class="sp-drop" for="spFile"><strong>📷 Take or choose a photo of your plate</strong>Opens camera on mobile · photo is NOT saved anywhere</label>
+        <input type="file" id="spFile" accept="image/*" capture="environment" style="display:none">
+        <button type="button" class="btn btn-primary" id="spAnalyze" style="margin-top:10px;width:100%;justify-content:center" disabled>Analyze plate</button>
+        <div class="sp-status" id="spStatus"></div>
+        <details style="margin-top:10px"><summary style="font-size:12px;font-weight:700;cursor:pointer">🔑 Photo-analysis setup (Anthropic API key)</summary>
+          <input class="sp-in" type="password" id="spKey" placeholder="sk-ant-… (your own API key)" autocomplete="off" style="margin-top:8px">
+          <label style="font-size:11.5px;color:var(--muted);display:flex;gap:6px;margin-top:6px"><input type="checkbox" id="spKeyRemember" checked> Remember on this device only</label>
+          <p class="sp-note">Recognising food in a photo needs an AI vision model, which can't run inside this offline file. The photo is shrunk in memory, sent once to Anthropic's API for analysis, and cleared right after — this journal never stores it. Use a key with a low spend limit, since it is kept in this browser's storage. Manual mode needs no key and works fully offline.</p>
+        </details>
+      </div>
+      <div id="spPanelManual" class="sp-box">
+        <h3>Add dishes</h3>
+        <div class="sp-combos" id="spCombos"></div>
+        <input class="sp-in" id="spSearch" placeholder="🔍 Search idli, dosa, sambar, biryani…" autocomplete="off">
+        <div class="sp-chips" id="spChips" style="margin-top:8px"></div>
+        <div class="sp-results" id="spResults"></div>
+        <details style="margin-top:10px"><summary style="font-size:12px;font-weight:700;cursor:pointer">＋ Add a dish that isn't listed</summary>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px">
+            <input class="sp-in" id="cuName" placeholder="Dish name" style="grid-column:1/3">
+            <input class="sp-in" id="cuG" type="number" placeholder="Serving weight (g)">
+            <input class="sp-in" id="cuKcal" type="number" placeholder="kcal per serving">
+            <input class="sp-in" id="cuC" type="number" placeholder="Carbs (g)">
+            <input class="sp-in" id="cuP" type="number" placeholder="Protein (g)">
+            <input class="sp-in" id="cuF" type="number" placeholder="Fat (g)">
+            <input class="sp-in" id="cuFib" type="number" placeholder="Fibre (g)">
+            <button type="button" class="btn btn-light" id="cuAdd" style="grid-column:1/3;justify-content:center">Add to plate</button>
+          </div>
+        </details>
+      </div>
+    </div>
+    <div>
+      <div class="sp-box"><h3>Your plate</h3><div id="spPlate"></div></div>
+      <div class="sp-box" style="margin-top:12px"><h3>Nutrition breakdown</h3><div id="spSummary"></div></div>
+    </div>
+  </div>
+  <div class="sp-save">
+    <label><input type="checkbox" id="spSplit"> Log each dish as a separate row</label>
+    <div style="display:flex;gap:8px"><button type="button" class="btn btn-light" id="spClear">Clear plate</button><button type="button" class="btn btn-primary" id="spSave">＋ Add to Food log</button></div>
+  </div>
+  <p class="sp-note">Values are estimates for typical home-style preparations (per-100 g figures in the style of ICMR-NIN/IFCT food tables) and vary with oil, salt and recipe. Use them to compare meals and spot patterns — not as medical advice or for insulin dosing. Share targets with your doctor/dietitian.</p>
+</div>
 </div>
 
 <!-- Entry Add/Edit Modal -->
@@ -904,6 +1015,10 @@ const schemas={
   ['fat','Fat (g)','number'],
   ['fibre','Fibre (g)','number'],
   ['sugar','Total sugar (g)','number'],
+  ['sodium','Sodium (mg)','number'],
+  ['calcium','Calcium (mg)','number'],
+  ['iron','Iron (mg)','number'],
+  ['potassium','Potassium (mg)','number'],
   ['oil','Oil / ghee used (g or ml)','text'],
   ['preparation','Preparation method','text'],
   ['notes','Notes','textarea']
@@ -2658,7 +2773,7 @@ const tabSheetMap={
 const exportHeaders={
   diabetes:[['date','Date'],['time','Time'],['type','Reading Type'],['value','Result'],['unit','Unit'],['mealTiming','Meal Timing / Context'],['medication','Medication / Dose Taken'],['symptoms','Symptoms'],['notes','Notes']],
   exercise:[['date','Date'],['activity','Activity Type'],['duration','Duration (min)'],['distance','Distance (km)'],['steps','Steps'],['speed','Speed (km/h)'],['incline','Incline / Band Resistance'],['calories','Calories (kcal)'],['intensity','Intensity'],['beforeGlucose','Before Glucose'],['afterGlucose','After Glucose'],['notes','Notes']],
-  food:[['date','Date'],['time','Time'],['mealType','Meal Type'],['food','Food Item(s)'],['quantity','Quantity / Portion'],['weightType','Weight Basis'],['calories','Calories (kcal)'],['carbs','Carbs (g)'],['protein','Protein (g)'],['fat','Fat (g)'],['fibre','Fibre (g)'],['sugar','Sugar (g)'],['oil','Oil / Ghee'],['preparation','Preparation'],['notes','Notes']],
+  food:[['date','Date'],['time','Time'],['mealType','Meal Type'],['food','Food Item(s)'],['quantity','Quantity / Portion'],['weightType','Weight Basis'],['calories','Calories (kcal)'],['carbs','Carbs (g)'],['protein','Protein (g)'],['fat','Fat (g)'],['fibre','Fibre (g)'],['sugar','Sugar (g)'],['sodium','Sodium (mg)'],['calcium','Calcium (mg)'],['iron','Iron (mg)'],['potassium','Potassium (mg)'],['oil','Oil / Ghee'],['preparation','Preparation'],['notes','Notes']],
   body:[['date','Date'],['weight','Weight (kg)'],['height','Height (Fixed)'],['bmi','BMI'],['waist','Waist (cm)'],['bp','Blood Pressure'],['heartRate','Resting HR (bpm)'],['bodyFat','Body Fat (%)'],['notes','Notes']],
   sleep:[['date','Date'],['sleepStart','Sleep Start'],['wakeTime','Wake-up Time'],['duration','Duration (hrs)'],['water','Water (ml)'],['stress','Stress (1-10)'],['energy','Energy (1-10)'],['shift','Shift'],['symptoms','Symptoms'],['notes','Notes']],
   medications:[['date','Date'],['medCategory','Category'],['medicine','Medicine / Insulin / Supplement'],['dosage','Dosage'],['schedule','Schedule / Timing'],['provider','Doctor / Clinic'],['notes','Notes']],
@@ -2938,6 +3053,360 @@ document.getElementById('choosePdfBtn').addEventListener('click',()=>{
 });
 
 render();
+
+// ================= SMART PLATE =================
+// id,name,cat,unit label,grams per unit, kcal,carb,protein,fat,fibre,sugar,sodium mg,calcium mg,iron mg,potassium mg,GI class  (ALL per 100 g, as served/cooked)
+const SP_RAW=[
+['idli','Idli','tiffin','1 idli',40,146,29.5,4.4,0.4,1.0,0.5,190,15,0.8,70,'M'],
+['dosa_plain','Plain dosa','tiffin','1 dosa',80,168,29,3.9,3.7,1.2,0.5,240,20,1.0,80,'H'],
+['dosa_masala','Masala dosa (with potato)','tiffin','1 dosa',180,165,24,3.5,6.3,1.8,1.0,280,22,1.1,190,'H'],
+['dosa_ghee','Ghee roast dosa','tiffin','1 dosa',100,255,33,5,11,1.2,0.5,250,20,1.0,85,'H'],
+['dosa_set','Set dosa','tiffin','1 piece',50,175,30,4,4,1.0,0.5,230,18,1.0,75,'M'],
+['dosa_rava','Rava dosa','tiffin','1 dosa',90,200,30,4.2,7.5,1.3,0.6,270,15,0.9,70,'H'],
+['neer_dosa','Neer dosa','tiffin','1 dosa',50,130,28,2,0.8,0.6,0.2,110,5,0.4,40,'H'],
+['pesarattu','Pesarattu (green gram dosa)','tiffin','1 dosa',90,160,22,8,4.5,3.6,0.8,230,30,1.8,190,'L'],
+['dosa_ragi','Ragi dosa','tiffin','1 dosa',80,150,27,3.6,3,3.0,0.5,220,130,1.5,160,'M'],
+['adai','Adai (mixed dal dosa)','tiffin','1 adai',90,190,26,8,6,4.0,0.5,240,45,2.0,200,'L'],
+['uttapam','Onion uttapam','tiffin','1 uttapam',120,150,24,4.6,4,1.8,1.5,230,25,1.0,110,'M'],
+['vada_medu','Medu vada','tiffin','1 vada',45,300,27,9,17,3.0,0.5,330,35,2.5,200,'M'],
+['pongal','Ven pongal','tiffin','1 katori',150,160,23,4.5,5.5,1.5,0.3,300,20,0.9,90,'H'],
+['upma','Rava upma','tiffin','1 katori',150,150,22,3.6,5.5,1.8,0.8,310,18,1.0,100,'H'],
+['poori','Poori','tiffin','1 poori',35,350,40,7,18,2.5,0.5,150,20,1.6,100,'H'],
+['idiyappam','Idiyappam (string hoppers)','tiffin','1 piece',45,140,31,2.5,0.4,0.8,0.2,90,8,0.5,40,'H'],
+['appam','Appam','tiffin','1 appam',60,150,30,2.5,2.0,0.8,1.5,120,10,0.5,60,'H'],
+['puttu','Puttu (rice, plain)','tiffin','1 cup',100,150,31,3,1.5,1.2,0.3,100,10,0.6,60,'H'],
+['puttu_ragi','Ragi puttu','tiffin','1 cup',100,130,27,3,1.2,2.5,0.3,100,100,1.5,150,'M'],
+['paniyaram','Kuzhi paniyaram','tiffin','1 piece',25,190,29,5,6,1.5,0.5,260,20,1.2,90,'M'],
+['ragi_mudde','Ragi mudde (ragi ball)','tiffin','1 ball',150,120,25,3,0.7,2.5,0.3,15,110,1.8,150,'M'],
+
+['rice_white','Steamed white rice (cooked)','rice','1 katori',150,130,28.5,2.7,0.3,0.4,0.1,2,10,0.2,35,'H'],
+['rice_brown','Brown rice (cooked)','rice','1 katori',150,123,25.5,2.7,1.0,1.6,0.2,5,10,0.5,80,'M'],
+['rice_red','Red / matta rice (cooked)','rice','1 katori',150,125,26.5,2.8,0.8,1.5,0.2,5,12,0.6,70,'M'],
+['millet_foxtail','Foxtail millet / thinai (cooked)','rice','1 katori',150,115,22.5,3.5,1.0,2.5,0.2,4,10,0.9,60,'M'],
+['millet_kodo','Kodo / little millet (cooked)','rice','1 katori',150,110,22,3.0,0.9,2.8,0.2,4,10,0.9,60,'M'],
+['curd_rice','Curd rice','rice','1 katori',200,110,17,3.5,3.2,0.5,1,250,60,0.3,90,'M'],
+['lemon_rice','Lemon rice','rice','1 katori',150,160,26,3,5,1.2,0.5,330,15,0.8,60,'H'],
+['tamarind_rice','Tamarind rice (puliyogare)','rice','1 katori',150,170,27,3,6,1.5,1,380,20,1.0,80,'H'],
+['tomato_rice','Tomato rice','rice','1 katori',150,150,26,3,4,1.2,1.5,320,15,0.7,100,'H'],
+['coconut_rice','Coconut rice','rice','1 katori',150,190,26,3,8,1.8,0.5,300,15,0.8,90,'H'],
+['sambar_rice','Sambar rice','rice','1 katori',200,115,19,3.5,2.5,1.8,1,280,25,0.9,110,'H'],
+['bisibele','Bisi bele bath','rice','1 katori',200,140,20,5,4.5,2.5,1.5,320,28,1.2,150,'M'],
+['khichdi','Khichdi (dal + rice)','rice','1 katori',200,125,20.5,4.8,2.4,2.2,0.5,250,25,1.2,120,'M'],
+['veg_biryani','Vegetable biryani','rice','1 katori',200,160,24,4,5.5,1.8,1,330,25,1.0,140,'H'],
+['chicken_biryani','Chicken biryani (Hyderabadi dum)','rice','1 katori',200,185,22,9,7,1.0,0.8,420,20,1.2,150,'H'],
+['mutton_biryani','Mutton biryani','rice','1 katori',200,200,21,9.5,9,0.9,0.8,430,22,1.6,160,'H'],
+
+['chapati','Chapati / phulka (wheat)','roti','1 piece',40,300,50,9,6.5,7.0,1,250,45,3.0,230,'M'],
+['paratha','Plain paratha','roti','1 piece',60,330,45,8,13,4.5,1,400,40,2.5,200,'H'],
+['parotta','Kerala parotta','roti','1 piece',80,360,47,7,16,2.0,1.5,420,25,1.5,120,'H'],
+['ragi_roti','Ragi roti','roti','1 piece',60,230,45,5,2.5,5,0.5,150,200,2.5,250,'M'],
+['jowar_roti','Jowar roti','roti','1 piece',50,240,48,6.5,1.5,5,0.5,100,20,2.5,200,'M'],
+
+['sambar','Sambar','curry','1 katori',150,70,9.5,3.5,2.3,2.5,2,320,35,1.3,200,'L'],
+['rasam','Rasam','curry','1 katori',150,25,4,1,0.7,0.6,1,300,12,0.5,120,'L'],
+['dal_toor','Dal (toor, cooked, thin)','curry','1 katori',150,100,13,6,2.5,3.5,1,250,25,1.6,220,'L'],
+['dal_tadka','Pappu / dal tadka','curry','1 katori',150,115,13,6.5,4,3.5,1,300,30,1.7,240,'L'],
+['dal_moong','Moong dal (cooked)','curry','1 katori',150,95,14,7,1.2,3.5,1,200,22,1.4,230,'L'],
+['kootu','Kootu (dal + vegetable)','curry','1 katori',150,90,9,4.5,4.5,3.5,2,260,45,1.4,250,'L'],
+['mor_kuzhambu','Mor kuzhambu (buttermilk curry)','curry','1 katori',150,60,5,2.5,3.5,0.8,2.5,260,70,0.3,110,'L'],
+['vatha_kuzhambu','Vatha kuzhambu (tamarind)','curry','1 katori',150,90,10,2,5,2.0,3,400,30,1.5,230,'M'],
+
+['poriyal_beans','Beans poriyal','veg','1 katori',100,85,8,2.5,5,3.5,2.5,230,45,1.0,200,'L'],
+['cabbage_thoran','Cabbage thoran','veg','1 katori',100,80,7,2,5,2.5,3,220,40,0.7,200,'L'],
+['keerai','Keerai / spinach poriyal','veg','1 katori',100,70,5,3,4.5,2.5,1,180,120,2.5,300,'L'],
+['avial','Avial','veg','1 katori',100,100,8,2.5,6.5,3.0,2,230,35,0.9,220,'L'],
+['mixed_veg','Mixed vegetable curry','veg','1 katori',100,85,9,2.5,4.5,3.0,3,260,30,0.9,230,'L'],
+['potato_fry','Potato fry / roast','veg','1 katori',100,150,20,2,7,2.0,1,250,12,1.0,420,'H'],
+['brinjal','Brinjal curry (gutti vankaya)','veg','1 katori',100,115,8,2.2,8,3.5,3,290,25,0.8,230,'L'],
+['bhindi','Okra / bhindi fry','veg','1 katori',100,105,9,2.5,6.5,3.5,2.5,240,70,0.9,260,'L'],
+['raw_banana','Raw banana fry (vazhakkai)','veg','1 katori',100,140,21,1.5,6,2.5,2,200,10,0.7,350,'M'],
+['cucumber_salad','Cucumber / onion salad','veg','1 katori',100,20,4,0.8,0.1,1.0,2,10,20,0.4,150,'L'],
+['sprout_salad','Sprouts salad (moong)','veg','1 katori',100,105,17,7.5,0.5,4.5,2,15,35,1.8,310,'L'],
+
+['coconut_chutney','Coconut chutney','chutney','2 tbsp',30,190,8,3,16,4.5,2,170,15,1.0,230,'L'],
+['tomato_chutney','Tomato chutney','chutney','2 tbsp',30,85,8,1.4,5.5,1.8,4,240,12,0.6,200,'L'],
+['peanut_chutney','Peanut chutney','chutney','2 tbsp',30,270,11,11,20,4,2,250,30,1.5,280,'L'],
+['mint_chutney','Mint / coriander chutney','chutney','2 tbsp',30,70,7,2.5,4,2.5,1,300,50,2.0,250,'L'],
+['idli_podi','Idli podi (gunpowder)','chutney','1 tbsp',8,390,45,17,16,10,2,600,150,5,650,'L'],
+
+['egg_boiled','Boiled egg','nonveg','1 egg',50,155,1.1,12.6,10.6,0,1.1,124,50,1.2,126,'L'],
+['omelette','Omelette (1 egg, oil)','nonveg','1 omelette',60,200,1.5,11,16,0.2,1,300,45,1.1,130,'L'],
+['egg_curry','Egg curry (1 egg + gravy)','nonveg','1 serving',150,125,4,8,9,1.0,1.5,380,40,1.2,160,'L'],
+['chicken_curry','Chicken curry','nonveg','1 katori',150,165,4,16.5,9.2,1.0,1.5,380,18,1.2,230,'L'],
+['chicken_fry','Chicken 65 / fry','nonveg','4 pieces',100,250,8,22,15,0.5,0.5,520,20,1.3,260,'L'],
+['chicken_tandoori','Grilled / tandoori chicken','nonveg','1 piece',100,165,3,26,5.5,0.3,1,430,15,1.1,300,'L'],
+['fish_curry','Fish curry','nonveg','1 katori',150,110,3.5,12,5.5,0.8,1.5,380,35,0.9,300,'L'],
+['fish_fry','Fish fry (shallow fried)','nonveg','1 piece',80,200,6,20,11,0.3,0.5,450,35,1.0,330,'L'],
+['prawn','Prawn masala','nonveg','1 katori',100,130,4,16,5,0.8,1,500,90,1.5,200,'L'],
+['mutton_curry','Mutton curry','nonveg','1 katori',150,190,4,17,12,0.8,1,420,22,2.2,250,'L'],
+
+['curd','Curd (plain)','dairy','1 katori',100,60,4.7,3.1,3.2,0,4,45,120,0.1,150,'L'],
+['cucumber_raita','Cucumber raita','dairy','1 katori',100,55,5,2.5,2.5,0.5,3,100,80,0.2,160,'L'],
+['buttermilk','Buttermilk (chaas)','dairy','1 glass',200,25,3,1.2,0.9,0,2.5,150,50,0.1,70,'L'],
+['milk_toned','Milk (toned)','dairy','1 glass',200,58,4.7,3.1,3.0,0,4.7,45,120,0.1,150,'L'],
+['paneer','Paneer','dairy','50 g portion',50,265,1.2,18,20.8,0,1,22,200,0.2,100,'L'],
+
+['sundal','Chana sundal','snack','1 katori',100,160,22,8,4.5,6.0,2,150,45,2.5,300,'L'],
+['murukku','Murukku / chakli','snack','1 piece',20,500,55,10,26,3,0.5,500,30,2.5,180,'H'],
+['banana_chips','Banana chips','snack','1 handful',25,520,55,2,33,4,0.5,300,10,0.8,500,'M'],
+['bonda','Aloo bonda','snack','1 bonda',60,250,26,4.5,14,2.0,1.5,400,20,1.2,250,'H'],
+['bajji','Mirchi / onion bajji','snack','1 piece',40,280,28,6,16,2.5,2,450,25,1.5,200,'H'],
+['pakoda','Onion pakoda','snack','1 handful',40,400,38,8,24,3.5,2,420,30,2.0,300,'H'],
+['masala_vada','Masala vada (chana dal)','snack','1 vada',40,280,25,10,16,5,0.5,300,40,2.5,250,'M'],
+['peanuts','Roasted peanuts','snack','1 handful',20,567,16,26,49,8.5,4,5,90,4.6,705,'L'],
+['almonds','Almonds','snack','5 almonds',6,579,22,21,50,12.5,4,1,260,3.7,730,'L'],
+
+['payasam','Payasam (semiya / rice)','sweet','1 katori',100,160,25,3.5,5,0.3,18,40,90,0.3,120,'H'],
+['sweet_pongal','Sweet pongal (sakkarai)','sweet','1 katori',100,200,34,3,6,0.8,18,40,30,1.0,100,'H'],
+['kesari','Rava kesari','sweet','1 katori',100,260,40,3,10,0.8,26,40,15,0.8,60,'H'],
+['mysore_pak','Mysore pak','sweet','1 piece',30,500,48,5,32,1.5,40,20,25,1.5,100,'H'],
+['gulab_jamun','Gulab jamun','sweet','1 piece',40,300,45,4,12,0.5,35,60,60,0.5,100,'H'],
+
+['coffee_sugar','Filter coffee (milk + sugar)','drink','1 cup',150,50,7,1.6,1.8,0,6,25,55,0,100,'M'],
+['coffee_nosugar','Filter coffee (milk, no sugar)','drink','1 cup',150,28,2.8,1.6,1.5,0,2.5,25,55,0,100,'L'],
+['tea_sugar','Tea with milk & sugar','drink','1 cup',150,45,7,1.1,1.5,0,6,20,40,0.1,70,'M'],
+['tea_nosugar','Tea with milk, no sugar','drink','1 cup',150,25,2.6,1.2,1.3,0,2.6,20,40,0.1,70,'L'],
+['coconut_water','Tender coconut water','drink','1 glass',200,19,4,0.2,0.2,1.1,3.7,105,24,0.3,250,'L'],
+
+['banana','Banana','fruit','1 medium',100,89,22.8,1.1,0.3,2.6,12,1,5,0.3,358,'M'],
+['papaya','Papaya','fruit','1 katori',150,32,7.2,0.5,0.1,1.7,5.5,8,20,0.3,180,'M'],
+['guava','Guava','fruit','1 medium',100,68,14.3,2.6,1,5.4,9,2,18,0.3,417,'L'],
+['apple','Apple','fruit','1 medium',150,52,13.8,0.3,0.2,2.4,10,1,6,0.1,107,'L'],
+['orange','Orange / sathukudi','fruit','1 medium',130,47,11.8,0.9,0.1,2.4,9,0,40,0.1,181,'L'],
+['pomegranate','Pomegranate','fruit','1 katori',100,83,18.7,1.7,1.2,4,13.7,3,10,0.3,236,'L'],
+['watermelon','Watermelon','fruit','1 katori',150,30,7.6,0.6,0.2,0.4,6.2,1,7,0.2,112,'H'],
+['mango','Mango','fruit','1 katori',150,60,15,0.8,0.4,1.6,13.7,1,11,0.2,168,'M'],
+
+['ghee','Ghee','extra','1 tsp',5,900,0,0,100,0,0,0,0,0,0,''],
+['oil','Cooking oil','extra','1 tsp',5,900,0,0,100,0,0,0,0,0,0,''],
+['sugar','Sugar','extra','1 tsp',5,400,100,0,0,0,100,1,1,0.1,2,'H']
+];
+const SP_COMBOS=[
+ ['Idli breakfast',[['idli',3],['sambar',1],['coconut_chutney',1]],'Breakfast'],
+ ['Dosa breakfast',[['dosa_plain',2],['sambar',1],['tomato_chutney',1]],'Breakfast'],
+ ['Pesarattu breakfast',[['pesarattu',2],['coconut_chutney',1]],'Breakfast'],
+ ['Pongal + vada',[['pongal',1],['vada_medu',1],['sambar',0.5],['coconut_chutney',1]],'Breakfast'],
+ ['South Indian lunch',[['rice_white',1.5],['sambar',1],['poriyal_beans',1],['rasam',1],['curd',1]],'Lunch'],
+ ['Diabetes-friendlier lunch',[['rice_brown',1],['dal_toor',1],['keerai',1],['cucumber_salad',1],['curd',1]],'Lunch'],
+ ['Millet lunch',[['millet_foxtail',1],['sambar',1],['cabbage_thoran',1],['buttermilk',1]],'Lunch'],
+ ['Non-veg lunch',[['rice_white',1],['chicken_curry',1],['poriyal_beans',1],['rasam',1]],'Lunch'],
+ ['Light dinner',[['chapati',2],['dal_tadka',1],['mixed_veg',1]],'Dinner']
+];
+
+(function(){
+const DISHES=SP_RAW.map(r=>({id:r[0],name:r[1],cat:r[2],unit:r[3],ug:r[4],kcal:r[5],c:r[6],p:r[7],f:r[8],fib:r[9],sug:r[10],na:r[11],ca:r[12],fe:r[13],k:r[14],gi:r[15]}));
+const BY={};DISHES.forEach(d=>BY[d.id]=d);
+const CATS=[['all','All'],['tiffin','Tiffin'],['rice','Rice & millets'],['roti','Rotis'],['curry','Dal & gravies'],['veg','Vegetables'],['chutney','Chutneys'],['nonveg','Egg / non-veg'],['dairy','Dairy'],['snack','Snacks'],['sweet','Sweets'],['drink','Drinks'],['fruit','Fruits'],['extra','Oil / sugar']];
+const $=id=>document.getElementById(id);
+const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const r1=n=>Math.round(n*10)/10;
+let plate=[],uid=0,cat='all',pendingFile=null,previewUrl=null,busy=false;
+const KEYS=['kcal','c','p','f','fib','sug','na','ca','fe','k'];
+
+function dishOf(it){return it.custom||BY[it.id]}
+function gramsOf(it){const d=dishOf(it);return it.mode==='g'?(+it.qty||0):(+it.qty||0)*d.ug}
+function nutOf(it){const d=dishOf(it),g=gramsOf(it),o={};KEYS.forEach(k=>o[k]=(d[k]||0)*g/100);return o}
+function totals(){const t={};KEYS.forEach(k=>t[k]=0);plate.forEach(it=>{const n=nutOf(it);KEYS.forEach(k=>t[k]+=n[k])});return t}
+
+// ---------- picker ----------
+function renderChips(){$('spChips').innerHTML=CATS.map(c=>`<button type="button" class="sp-chip ${c[0]===cat?'on':''}" data-cat="${c[0]}">${c[1]}</button>`).join('')}
+function renderResults(){
+  const q=$('spSearch').value.trim().toLowerCase();
+  const list=DISHES.filter(d=>(cat==='all'||d.cat===cat)&&(!q||d.name.toLowerCase().includes(q)||d.id.replace(/_/g,' ').includes(q)));
+  $('spResults').innerHTML=list.length?list.map(d=>{const k=d.kcal*d.ug/100,c=d.c*d.ug/100;
+    return `<div class="sp-res" data-add="${d.id}"><div><b>${E(d.name)}</b><small>${E(d.unit)} (${d.ug} g) · ${Math.round(k)} kcal · ${r1(c)} g carbs${d.gi?' · GI '+({L:'low',M:'medium',H:'high'}[d.gi]):''}</small></div><button type="button" class="sp-add" tabindex="-1">+</button></div>`}).join(''):'<div class="sp-empty">No match — add it as a custom dish below.</div>';
+}
+function addDish(id,qty,mode){
+  const d=BY[id];if(!d)return;
+  const ex=plate.find(x=>x.id===id&&x.mode==='unit'&&!x.custom);
+  if(ex&&mode!=='g'){ex.qty=(+ex.qty||0)+(qty||1)}else plate.push({uid:++uid,id,qty:qty||1,mode:mode||'unit'});
+  renderPlate();
+}
+
+// ---------- plate ----------
+function renderPlate(){
+  const el=$('spPlate');
+  if(!plate.length){el.innerHTML='<div class="sp-empty">Nothing on the plate yet.<br>Search a dish, tap a quick combo, or scan a photo.</div>';renderSummary();return}
+  el.innerHTML=plate.map(it=>{const d=dishOf(it);
+    return `<div class="sp-row" data-uid="${it.uid}">
+      <div><div class="nm">${E(d.name)}${it.ai?' <span class="pill" style="font-size:9.5px;padding:2px 6px">AI estimate</span>':''}</div><div class="sub" data-sub>${subText(it)}</div></div>
+      <div class="kc" data-kc>${Math.round(nutOf(it).kcal)} kcal</div>
+      <div class="ctl"><button type="button" class="sp-step" data-step="-1">−</button><input class="sp-in" type="number" min="0" step="${it.mode==='g'?10:0.5}" value="${r1(it.qty)}" data-qty>
+        <button type="button" class="sp-step" data-step="1">+</button>
+        <select class="sp-in" data-mode><option value="unit" ${it.mode!=='g'?'selected':''}>× ${E(d.unit.replace(/^1 /,''))}</option><option value="g" ${it.mode==='g'?'selected':''}>grams</option></select>
+        <button type="button" class="sp-x" data-del>×</button></div></div>`}).join('');
+  renderSummary();
+}
+function subText(it){const n=nutOf(it);return `${Math.round(gramsOf(it))} g · C ${r1(n.c)} · P ${r1(n.p)} · F ${r1(n.f)} · Fibre ${r1(n.fib)}`}
+function refreshRow(row,it){row.querySelector('[data-sub]').textContent=subText(it);row.querySelector('[data-kc]').textContent=Math.round(nutOf(it).kcal)+' kcal'}
+
+// ---------- summary + diabetes insights ----------
+const RDI={fib:30,sug:25,na:2000,ca:1000,fe:19,k:3500};
+function insights(t){
+  const meal=$('spMeal').value,main=['Breakfast','Lunch','Dinner'].includes(meal);
+  const rng={Breakfast:[30,60],Lunch:[30,60],Dinner:[30,60],'Morning snack':[10,30],'Evening snack':[10,30],'Late-night snack':[0,20],Beverage:[0,15]}[meal]||[30,60];
+  const out=[];const kc=t.kcal||1;
+  const cp=t.c*4/kc*100,fp=t.f*9/kc*100;
+  if(t.c>rng[1])out.push(['r',`Carbs ${r1(t.c)} g is above the usual ${rng[0]}–${rng[1]} g range many diabetes meal plans use for this meal. Trim the rice/tiffin portion, or swap part of it for sambar, dal, vegetables or sprouts.`]);
+  else if(t.c>=rng[0]||!main)out.push(['g',`Carbs ${r1(t.c)} g — within the typical ${rng[0]}–${rng[1]} g range for this meal.`]);
+  else out.push(['a',`Carbs ${r1(t.c)} g is on the lower side. That suits many people, but if you take insulin or sulfonylureas, ask your doctor how meal size and timing should work.`]);
+  if(cp>60&&t.c>rng[1]*0.6)out.push(['a',`Carbs supply ${Math.round(cp)}% of calories. South Indian plates often run 65–75% — nudging protein and vegetables up helps flatten the glucose rise.`]);
+  if(main&&t.p<15)out.push(['a',`Protein is only ${r1(t.p)} g. Add dal, sprouts, egg, curd/buttermilk, paneer, fish or chicken.`]);
+  else if(t.p>=15)out.push(['g',`Good protein: ${r1(t.p)} g.`]);
+  if(main&&t.fib<6)out.push(['a',`Fibre is low (${r1(t.fib)} g). Add a poriyal/thoran, keerai, salad, or switch to millets/brown rice.`]);
+  else if(t.fib>=8)out.push(['g',`Nice fibre: ${r1(t.fib)} g — it slows glucose absorption.`]);
+  let hiCarb=0,names=[];plate.forEach(it=>{const d=dishOf(it);if(d.gi==='H'){const c=nutOf(it).c;hiCarb+=c;names.push(d.name)}});
+  if(t.c>0&&hiCarb/t.c>0.5)out.push(['a',`Most carbs come from high-GI items (${E(names.slice(0,3).join(', '))}). Pair them with dal/veg/protein, or choose ragi, millets or brown rice.`]);
+  if(t.sug>10)out.push(['r',`Sugar ${r1(t.sug)} g — sweets, jaggery or sweetened drinks spike glucose fast.`]);
+  if(fp>35)out.push(['a',`Fat is ${Math.round(fp)}% of calories — check oil/ghee, fried items and coconut-heavy gravies.`]);
+  if(t.na>900)out.push(['a',`Sodium ≈ ${Math.round(t.na)} mg in one meal — pickles, papad, podi and salty gravies add up (BP matters in diabetes too).`]);
+  const vegG=plate.reduce((s,it)=>{const d=dishOf(it);return s+((d.cat==='veg')?gramsOf(it):0)},0),totG=plate.reduce((s,it)=>s+gramsOf(it),0);
+  const hasStarch=plate.some(it=>['rice','roti','tiffin'].includes(dishOf(it).cat));
+  if(main&&hasStarch&&totG>0&&vegG/totG<0.2)out.push(['a',`Vegetables are only ${Math.round(vegG/totG*100)}% of the plate by weight. The "half plate vegetables" rule works well with rice/roti meals.`]);
+  return out;
+}
+function renderSummary(){
+  const el=$('spSummary');
+  if(!plate.length){el.innerHTML='<div class="sp-empty">Add something to see calories, macros and micronutrients.</div>';return}
+  const t=totals(),cK=t.c*4,pK=t.p*4,fK=t.f*9,sumK=cK+pK+fK||1;
+  const seg=[[cK,'#f59e0b'],[pK,'#3b82f6'],[fK,'#f43f5e']];const R=52,C=2*Math.PI*R;let off=0;
+  const arcs=seg.map(([v,col])=>{const len=v/sumK*C,s=`<circle cx="64" cy="64" r="${R}" fill="none" stroke="${col}" stroke-width="13" stroke-dasharray="${len} ${C-len}" stroke-dashoffset="${-off}"/>`;off+=len;return s}).join('');
+  const mac=(n,g,k,col)=>`<div class="m"><div class="top"><span>${n}</span><span>${r1(g)} g${k!=null?` · ${Math.round(k/sumK*100)}%`:''}</span></div><div class="sp-bar"><i style="width:${Math.min(100,k!=null?k/sumK*100:g/RDI.fib*100)}%;background:${col}"></i></div></div>`;
+  const mic=(n,v,u,k)=>`<div class="sp-micro"><small>${n}</small><b>${u==='g'?r1(v):Math.round(v*(k==='fe'?10:1))/(k==='fe'?10:1)} ${u}</b><em>${Math.round(v/RDI[k]*100)}% RDI</em></div>`;
+  el.innerHTML=`<div class="sp-summary"><div class="sp-ring"><svg width="128" height="128" viewBox="0 0 128 128"><circle cx="64" cy="64" r="${R}" fill="none" stroke="var(--line)" stroke-width="13"/>${arcs}</svg><div class="mid"><b>${Math.round(t.kcal)}</b><span>kcal</span></div></div>
+   <div class="sp-mac">${mac('Carbs',t.c,cK,'#f59e0b')}${mac('Protein',t.p,pK,'#3b82f6')}${mac('Fat',t.f,fK,'#f43f5e')}${mac('Fibre',t.fib,null,'#22c55e')}</div></div>
+   <div class="sp-micros">${mic('Fibre',t.fib,'g','fib')}${mic('Sugar',t.sug,'g','sug')}${mic('Sodium',t.na,'mg','na')}${mic('Calcium',t.ca,'mg','ca')}${mic('Iron',t.fe,'mg','fe')}${mic('Potassium',t.k,'mg','k')}</div>
+   <div class="sp-ins">${insights(t).map(i=>`<div class="sp-i ${i[0]}">${i[0]==='g'?'✓ ':i[0]==='r'?'⚠ ':'• '}${i[1]}</div>`).join('')}</div>
+   <p class="sp-note" style="margin-top:8px">% RDI = share of an approximate adult daily reference (fibre 30 g, sugar 25 g limit, sodium 2000 mg, calcium 1000 mg, iron 19 mg, potassium 3500 mg).</p>`;
+}
+
+// ---------- save to food log ----------
+function today(){const d=new Date();return new Date(d.getTime()-d.getTimezoneOffset()*60000).toISOString().slice(0,10)}
+function nowT(){const d=new Date();return String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')}
+function mkRecord(items,notes){
+  const t={};KEYS.forEach(k=>t[k]=0);items.forEach(it=>{const n=nutOf(it);KEYS.forEach(k=>t[k]+=n[k])});
+  return {id:Date.now()+Math.floor(Math.random()*100000),createdAt:new Date().toISOString(),
+    date:$('spDate').value||today(),time:$('spTime').value||'',mealType:$('spMeal').value,
+    food:items.map(it=>dishOf(it).name).join(' + '),
+    quantity:items.map(it=>it.mode==='g'?`${r1(it.qty)} g`:`${r1(it.qty)} × ${dishOf(it).unit.replace(/^1 /,'')} (${Math.round(gramsOf(it))} g)`).join(' + '),
+    weightType:'As served',calories:String(Math.round(t.kcal)),carbs:String(r1(t.c)),protein:String(r1(t.p)),fat:String(r1(t.f)),fibre:String(r1(t.fib)),sugar:String(r1(t.sug)),
+    sodium:String(Math.round(t.na)),calcium:String(Math.round(t.ca)),iron:String(r1(t.fe)),potassium:String(Math.round(t.k)),
+    oil:'',preparation:'',notes:notes};
+}
+function savePlate(){
+  if(!plate.length){$('spSummary').innerHTML='<div class="sp-i a">Add at least one dish first.</div>';return}
+  const note='Logged via Smart Plate'+(plate.some(i=>i.ai)?' (photo scan, portions estimated)':'')+' — estimated nutrition.';
+  if($('spSplit').checked)plate.forEach(it=>db.food.push(mkRecord([it],note)));else db.food.push(mkRecord(plate,note));
+  saveDB();closePlate();render();go('food');
+}
+
+// ---------- open / close ----------
+function resetScan(){
+  if(previewUrl){URL.revokeObjectURL(previewUrl);previewUrl=null}
+  pendingFile=null;const p=$('spPreview');p.removeAttribute('src');p.style.display='none';
+  $('spFile').value='';$('spAnalyze').disabled=true;
+}
+function openPlate(){
+  plate=[];uid=0;cat='all';$('spSearch').value='';$('spDate').value=today();$('spTime').value=nowT();
+  const h=new Date().getHours();$('spMeal').value=h<11?'Breakfast':h<16?'Lunch':h<19?'Evening snack':'Dinner';
+  $('spStatus').textContent='';resetScan();setTab('manual');renderChips();renderResults();renderPlate();
+  $('spKey').value=localStorage.getItem('gj_vision_key')||'';
+  $('spBackdrop').classList.add('open');
+}
+function closePlate(){resetScan();$('spBackdrop').classList.remove('open')}
+function setTab(t){
+  document.querySelectorAll('.sp-tab').forEach(b=>b.classList.toggle('on',b.dataset.sptab===t));
+  $('spPanelScan').style.display=t==='scan'?'':'none';$('spPanelManual').style.display=t==='manual'?'':'none';
+}
+
+// ---------- photo analysis (image held in memory only, then discarded) ----------
+async function shrink(file){
+  const url=URL.createObjectURL(file);
+  try{
+    const img=await new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=()=>rej(new Error('Could not read that image'));i.src=url});
+    const s=Math.min(1,1024/Math.max(img.width,img.height)),cv=document.createElement('canvas');
+    cv.width=Math.round(img.width*s);cv.height=Math.round(img.height*s);cv.getContext('2d').drawImage(img,0,0,cv.width,cv.height);
+    const data=cv.toDataURL('image/jpeg',0.82).split(',')[1];cv.width=cv.height=0;return data;
+  }finally{URL.revokeObjectURL(url)}
+}
+function catalogText(){return DISHES.map(d=>`${d.id}|${d.name}|${d.unit}|${d.ug}g`).join('\n')}
+async function analyze(){
+  if(busy||!pendingFile)return;
+  const key=$('spKey').value.trim();
+  if(!key){$('spStatus').style.color='var(--red-ink)';$('spStatus').textContent='Add your API key under "Photo-analysis setup" first — or use manual mode.';return}
+  if($('spKeyRemember').checked)localStorage.setItem('gj_vision_key',key);else localStorage.removeItem('gj_vision_key');
+  busy=true;$('spAnalyze').disabled=true;$('spStatus').style.color='var(--muted)';$('spStatus').textContent='Analyzing your plate…';
+  let b64=null;
+  try{
+    b64=await shrink(pendingFile);
+    const prompt=`This is a photo of a meal, probably South Indian. Identify every distinct food or drink and estimate the weight in grams of the portion shown (judge from plate, katori, spoon and food size).
+Match each item to this catalog where reasonable (id|name|unit|grams per unit):
+${catalogText()}
+Reply with ONLY JSON: {"items":[{"id":"<catalog id or null>","name":"<dish name>","grams":<number>,"confidence":"high|medium|low","per100":{"kcal":0,"c":0,"p":0,"f":0,"fib":0}}],"notes":"<one short sentence>"}
+"per100" (nutrition per 100 g) is required only when id is null. If no food is visible return {"items":[],"notes":"No food detected"}.`;
+    const resp=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'content-type':'application/json','x-api-key':key,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},
+      body:JSON.stringify({model:'claude-sonnet-5-5',max_tokens:1500,messages:[{role:'user',content:[{type:'image',source:{type:'base64',media_type:'image/jpeg',data:b64}},{type:'text',text:prompt}]}]})});
+    if(!resp.ok){const e=await resp.text();throw new Error(resp.status===401?'API key was rejected — check it and try again.':`Analysis failed (${resp.status}). ${e.slice(0,120)}`)}
+    const j=await resp.json(),txt=(j.content||[]).map(c=>c.text||'').join('');
+    const a=txt.indexOf('{'),z=txt.lastIndexOf('}');if(a<0||z<0)throw new Error('Could not understand the analysis result.');
+    const out=JSON.parse(txt.slice(a,z+1));
+    let added=0;
+    (out.items||[]).forEach(x=>{
+      const g=Math.max(5,Math.round(+x.grams||0));if(!g)return;
+      if(x.id&&BY[x.id]){const d=BY[x.id];plate.push({uid:++uid,id:x.id,qty:Math.max(0.5,Math.round(g/d.ug*2)/2),mode:'unit',ai:true})}
+      else if(x.per100){const p=x.per100;plate.push({uid:++uid,ai:true,qty:g,mode:'g',custom:{id:'ai_'+uid,name:String(x.name||'Unknown dish').slice(0,60),unit:'1 serving',ug:g,cat:'custom',gi:'',kcal:+p.kcal||0,c:+p.c||0,p:+p.p||0,f:+p.f||0,fib:+p.fib||0,sug:0,na:0,ca:0,fe:0,k:0}})}
+      added++;
+    });
+    renderPlate();
+    $('spStatus').style.color='var(--green-ink)';
+    $('spStatus').textContent=added?`Found ${added} item${added>1?'s':''}. Photo discarded. Please check each portion below — adjust anything that looks off.${out.notes?' '+out.notes:''}`:'No food detected. Photo discarded — try a clearer, top-down shot or build the plate manually.';
+  }catch(e){
+    $('spStatus').style.color='var(--red-ink)';$('spStatus').textContent=(e&&e.message?e.message:'Analysis failed')+(e instanceof TypeError?' (network / browser blocked the request)':'');
+  }finally{b64=null;resetScan();busy=false}
+}
+
+// ---------- events ----------
+$('plateBtn').addEventListener('click',openPlate);
+$('spClose').addEventListener('click',closePlate);
+$('spClear').addEventListener('click',()=>{plate=[];renderPlate()});
+$('spSave').addEventListener('click',savePlate);
+$('spMeal').addEventListener('change',renderSummary);
+document.querySelectorAll('.sp-tab').forEach(b=>b.addEventListener('click',()=>setTab(b.dataset.sptab)));
+$('spChips').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(!b)return;cat=b.dataset.cat;renderChips();renderResults()});
+$('spSearch').addEventListener('input',renderResults);
+$('spResults').addEventListener('click',e=>{const r=e.target.closest('[data-add]');if(r)addDish(r.dataset.add,1,'unit')});
+$('spCombos').innerHTML=SP_COMBOS.map((c,i)=>`<button type="button" class="sp-combo" data-combo="${i}">${E(c[0])}</button>`).join('');
+$('spCombos').addEventListener('click',e=>{const b=e.target.closest('[data-combo]');if(!b)return;const cb=SP_COMBOS[+b.dataset.combo];if(cb[2])$('spMeal').value=cb[2];cb[1].forEach(([id,q])=>addDish(id,q,'unit'));renderSummary()});
+$('spPlate').addEventListener('input',e=>{
+  const row=e.target.closest('[data-uid]');if(!row)return;const it=plate.find(x=>x.uid==row.dataset.uid);if(!it)return;
+  if(e.target.matches('[data-qty]')){it.qty=+e.target.value||0;refreshRow(row,it);renderSummary()}
+});
+$('spPlate').addEventListener('change',e=>{
+  const row=e.target.closest('[data-uid]');if(!row)return;const it=plate.find(x=>x.uid==row.dataset.uid);if(!it)return;
+  if(e.target.matches('[data-mode]')){const d=dishOf(it),g=gramsOf(it);it.mode=e.target.value;it.qty=it.mode==='g'?Math.round(g):Math.round(g/d.ug*2)/2;renderPlate()}
+});
+$('spPlate').addEventListener('click',e=>{
+  const row=e.target.closest('[data-uid]');if(!row)return;const it=plate.find(x=>x.uid==row.dataset.uid);if(!it)return;
+  if(e.target.closest('[data-del]')){plate=plate.filter(x=>x!==it);renderPlate();return}
+  const st=e.target.closest('[data-step]');
+  if(st){const step=it.mode==='g'?10:0.5;it.qty=Math.max(0,r1((+it.qty||0)+step*(+st.dataset.step)));renderPlate()}
+});
+$('spFile').addEventListener('change',e=>{
+  const f=e.target.files&&e.target.files[0];if(!f)return;
+  if(previewUrl)URL.revokeObjectURL(previewUrl);
+  pendingFile=f;previewUrl=URL.createObjectURL(f);const p=$('spPreview');p.src=previewUrl;p.style.display='block';
+  $('spAnalyze').disabled=false;$('spStatus').textContent='';
+});
+$('spAnalyze').addEventListener('click',analyze);
+$('cuAdd').addEventListener('click',()=>{
+  const name=$('cuName').value.trim(),g=+$('cuG').value;if(!name||!g)return;
+  const per=v=>(+v||0)*100/g;
+  plate.push({uid:++uid,qty:1,mode:'unit',custom:{id:'cu_'+uid,name,unit:'1 serving',ug:g,cat:'custom',gi:'',kcal:per($('cuKcal').value),c:per($('cuC').value),p:per($('cuP').value),f:per($('cuF').value),fib:per($('cuFib').value),sug:0,na:0,ca:0,fe:0,k:0}});
+  ['cuName','cuG','cuKcal','cuC','cuP','cuF','cuFib'].forEach(i=>$(i).value='');renderPlate();
+});
+window.__smartPlate={DISHES,get plate(){return plate},addDish,totals,openPlate,analyze,savePlate};
+})();
+
 </script>
 </body>
 </html>
