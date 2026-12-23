@@ -276,11 +276,7 @@ tr:hover td{background:var(--hover-row)}
 }
 @media(max-width:1120px){.grid{grid-template-columns:repeat(2,1fr)}.main{padding:22px}.content-grid{grid-template-columns:1fr}.lab-layout{grid-template-columns:1fr}}
 @media(max-width:720px){
-  .sidebar{width:68px;padding:17px 8px}
-  .brand{padding:4px 5px 20px}.brand-mark{width:43px;height:43px}
-  .brand-text,.nav-label,.nav button span:not(.ico){display:none}
-  .nav button{justify-content:center;padding:11px 5px}
-  .main{margin-left:68px;width:calc(100% - 68px);padding:18px 13px 35px}
+  .main{padding:12px 13px 35px}
   .topbar{align-items:flex-start;flex-direction:column;margin-bottom:18px}
   .topbar h1{font-size:24px}
   .top-actions{width:100%;margin-left:0}
@@ -342,6 +338,75 @@ tr:hover td{background:var(--hover-row)}
 .sp-save label{font-size:12px;color:var(--muted);display:flex;gap:6px;align-items:center}
 @media(max-width:760px){.sp-grid{grid-template-columns:1fr}.sp-meta{grid-template-columns:1fr 1fr}.sp-micros{grid-template-columns:1fr 1fr}.sp-modal{padding:16px!important}}
 
+
+/* dashboard layout */
+.content-grid{align-items:stretch}
+.content-grid>.card:nth-child(2){display:flex;flex-direction:column;contain:size;min-height:0}
+.content-grid>.card:nth-child(2) .quick-list{flex:1;min-height:0;overflow-y:auto;padding-right:2px}
+@media(max-width:1120px){.content-grid>.card:nth-child(2){contain:none}.content-grid>.card:nth-child(2) .quick-list{overflow:visible}}
+/* ===== v3: compact top row, calorie circle, profile, exercise/upload helpers, mobile drawer ===== */
+.top-row{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,.8fr) minmax(0,1.5fr);gap:12px;margin-bottom:12px;align-items:stretch}
+#stats{display:contents}
+.stat.compact{padding:12px 14px;display:flex;flex-direction:column;justify-content:center}
+.stat.compact .stat-icon{width:26px;height:26px;border-radius:8px;font-size:13px}
+.stat.compact .stat-value{font-size:26px;margin:6px 0 1px;line-height:1.1}
+.stat.compact .stat-sub{font-size:11px;line-height:1.35}
+.welcome{padding:10px 16px;margin-bottom:12px;border-radius:16px}.welcome h2{font-size:15px;margin:0 0 1px}.welcome p{font-size:11.5px}
+.content-grid{margin-bottom:12px}
+.cal-card{padding:12px 14px}
+.cc-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
+.cc-head h3{margin:0;font-size:13px}
+.cc-nav{display:flex;align-items:center;gap:2px}
+.cc-nav b{font-size:11px;color:var(--muted);font-weight:700;min-width:62px;text-align:center;cursor:pointer}
+.cc-nav button{border:0;background:var(--panel-alt);color:var(--muted);width:22px;height:22px;border-radius:7px;font-size:14px;line-height:1;padding:0}
+.cc-nav button:hover{color:var(--teal)}
+.cc-body{display:flex;align-items:center;gap:14px}
+.cc-ring{position:relative;width:132px;height:132px;flex:none}
+.cc-ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.cc-ring .mid{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1}
+.cc-ring .mid b{font-size:23px;letter-spacing:-.6px;font-weight:800}
+.cc-ring .mid span{font-size:10px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.5px;margin-top:2px}
+.cc-list{flex:1;min-width:0;display:grid;gap:7px}
+.cc-row{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;color:var(--muted)}
+.cc-row i,.cc-macros i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}
+.cc-row b{color:var(--ink);font-size:13px;font-weight:750}
+.cc-macros{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.cc-macros span{font-size:11px;color:var(--muted);background:var(--panel-alt);border:1px solid var(--line);border-radius:20px;padding:3px 9px}
+.cc-macros b{color:var(--ink)}
+.cc-foot{margin-top:7px;font-size:10.5px;color:var(--muted);line-height:1.4}
+.est-tag{font-size:9.5px;font-weight:800;font-style:normal;color:var(--amber-ink);background:var(--amber-bg);border-radius:6px;padding:1px 5px;margin-left:3px;vertical-align:middle}
+.profile-card{margin-bottom:14px;padding:14px 16px}
+.pf-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:10px;align-items:end}
+.pf-grid label{display:grid;gap:4px;font-size:11px;font-weight:650;color:var(--muted)}
+.pf-grid input,.pf-grid select{background:var(--input-bg);border:1px solid var(--input-border);color:var(--ink);border-radius:10px;padding:9px 10px;font-size:13px;width:100%}
+.pf-note{font-size:11.5px;color:var(--muted);margin-top:8px}
+.ex-hint{font-size:11px;color:var(--muted);margin-top:4px;line-height:1.4}
+.dbu-drop{display:flex;gap:12px;align-items:center;border:2px dashed var(--teal);background:var(--teal-soft);border-radius:14px;padding:12px 14px;cursor:pointer;color:var(--ink)}
+.dbu-drop b{display:block;font-size:13px;color:var(--teal)}.dbu-drop small{display:block;font-size:11px;color:var(--muted);margin-top:2px;font-weight:500}
+.dbu-ic{font-size:24px}
+.dbu-status{font-size:12px;margin-top:6px;font-weight:650;color:var(--muted)}.dbu-status.ok{color:var(--green-ink)}.dbu-status.warn{color:var(--amber-ink)}
+.dbu-chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.dbu-chip{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:20px;padding:5px 11px;font-size:11.5px;font-weight:700}
+.dbu-chip.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+.dbu-extra{display:flex;gap:6px;align-items:center;font-size:11.5px;color:var(--muted);margin-top:8px}
+.theme-toggle{padding:9px 11px;font-size:15px;line-height:1}
+.mnav-bar,.nav-scrim{display:none}
+@media(max-width:1120px){.top-row{grid-template-columns:1fr 1fr}.cal-card{grid-column:1/-1}}
+@media(max-width:820px){
+  .mnav-bar{display:flex;position:sticky;top:0;z-index:30;align-items:center;gap:10px;padding:9px 12px;background:var(--panel);border-bottom:1px solid var(--line);margin:-12px -13px 12px}
+  .mnav-bar button{border:1px solid var(--line);background:var(--panel-alt);color:var(--ink);border-radius:10px;width:38px;height:38px;font-size:18px;line-height:1;padding:0}
+  .mnav-bar b{flex:1;font-size:14px;font-weight:800;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .sidebar{width:272px;transform:translateX(-102%);transition:transform .22s ease;z-index:60}
+  body.nav-open .sidebar{transform:none;box-shadow:0 0 44px rgba(0,0,0,.5)}
+  .nav-scrim{display:block;position:fixed;inset:0;background:rgba(2,6,23,.55);z-index:55;opacity:0;pointer-events:none;transition:opacity .2s}
+  body.nav-open .nav-scrim{opacity:1;pointer-events:auto}
+  .main{margin-left:0;width:100%}
+  .topbar-title-wrap{display:none}
+  .top-actions .theme-toggle{display:none}
+  .pf-grid{grid-template-columns:1fr 1fr}.pf-grid .btn{grid-column:1/-1;justify-content:center}
+}
+@media(max-width:520px){.cc-body{flex-direction:column;align-items:stretch}.cc-ring{margin:0 auto}.stat.compact .stat-value{font-size:22px}}
+
 </style>
 </head>
 <body>
@@ -362,7 +427,9 @@ tr:hover td{background:var(--hover-row)}
   </nav>
 </aside>
 
+<div class="nav-scrim" id="navScrim"></div>
 <main class="main">
+<div class="mnav-bar"><button type="button" id="navToggle" aria-label="Open menu">☰</button><b id="mnavTitle">Dashboard</b><button type="button" id="themeToggleM" aria-label="Switch light / dark theme">◐</button></div>
 <header class="topbar">
   <div class="topbar-title-wrap">
     <h1>Gangadhar's Diabetic Journal</h1>
@@ -387,7 +454,7 @@ tr:hover td{background:var(--hover-row)}
     </div>
 
     <button class="btn btn-primary" id="addBtn">＋ Add entry</button>
-    <button class="theme-toggle" id="themeToggle" title="Switch Light / Dark Theme"><span id="themeIcon">🌙</span><span id="themeText">Dark Mode</span></button>
+    <button class="theme-toggle" id="themeToggle" title="Switch light / dark theme" aria-label="Switch light / dark theme"><span id="themeIcon">🌙</span></button>
   </div>
 </header>
 
@@ -399,7 +466,7 @@ tr:hover td{background:var(--hover-row)}
     </div>
     <div class="date" id="todayDate"></div>
   </div>
-  <div class="grid" id="stats"></div>
+  <div class="top-row"><div id="stats"></div><div class="card cal-card" id="calCard"></div></div>
 
   <!-- 75% Glucose & HbA1c History + 25% Quick Overview -->
   <div class="content-grid">
@@ -463,13 +530,13 @@ tr:hover td{background:var(--hover-row)}
 <section class="page" id="page-exercise">
   <p class="section-intro">Log walking, resistance band exercises, treadmill, strength training, cycling, stretching and everyday movement (ICMR goal: ≥150 min/week aerobic + ≥2 days resistance training).</p>
   <div class="toolbar"><p id="count-exercise">Exercise and activity history</p><button class="btn btn-primary" id="addExerciseBtn">＋ Add activity</button></div>
-  <div class="table-wrap"><table><thead><tr><th>Date</th><th>Activity</th><th>Duration</th><th>Distance</th><th>Steps</th><th>Calories</th><th>Notes</th><th>Actions</th></tr></thead><tbody id="rows-exercise"></tbody></table></div>
+  <div class="table-wrap"><table><thead><tr><th>Date</th><th>Activity</th><th>Duration</th><th>Details</th><th>kcal</th><th>Notes</th><th>Actions</th></tr></thead><tbody id="rows-exercise"></tbody></table></div>
 </section>
 
 <section class="page" id="page-food">
   <p class="section-intro">Record each meal or food item with portion size, raw/cooked weight and nutritional macros.</p>
   <div class="toolbar"><p id="count-food">Meals and nutrition history</p><div class="toolbar-btns"><button type="button" class="btn btn-plate" id="plateBtn">🍽 Smart Plate</button><button type="button" class="btn btn-primary" id="addFoodBtn">＋ Add food item</button></div></div>
-  <div class="table-wrap"><table><thead><tr><th>Date & Time</th><th>Meal</th><th>Food item</th><th>Quantity</th><th>Calories</th><th>Carbs</th><th>Protein</th><th>Fat</th><th>Fibre</th><th>Actions</th></tr></thead><tbody id="rows-food"></tbody></table></div>
+  <div class="table-wrap"><table><thead><tr><th>Date & Time</th><th>Meal</th><th>Food item</th><th>Quantity</th><th>kcal</th><th>Carbs</th><th>Protein</th><th>Fat</th><th>Fibre</th><th>Actions</th></tr></thead><tbody id="rows-food"></tbody></table></div>
 </section>
 
 <section class="page" id="page-body">
@@ -480,8 +547,9 @@ tr:hover td{background:var(--hover-row)}
     <span class="status-badge status-amber">● Overweight / Borderline (BMI: 23.0–24.9 | BP: 120–139 / 80–89 | HR: 86–100 bpm)</span>
     <span class="status-badge status-red">● Obese / High Alert (BMI: ≥25.0 or &lt;18.5 | BP: ≥140/90 | HR: &gt;100 or &lt;50 bpm)</span>
   </div>
+  <div class="card profile-card" id="profileCard"><div class="card-head" style="margin-bottom:10px"><div><h3>Profile</h3><p>One-time details · used for age, BMI and maintenance kcal</p></div><span class="pill" id="pfAge"></span></div><div class="pf-grid"><label>Date of birth<input type="date" id="pfDob"></label><label>Gender<select id="pfGender"><option value="">Select…</option><option value="male">Male</option><option value="female">Female</option></select></label><label>Height (cm)<input type="number" id="pfHeight" step="0.1" min="100" max="230" placeholder="e.g. 166.4"></label><button class="btn btn-primary" id="pfSave" type="button">Save profile</button></div><div class="pf-note" id="pfNote"></div></div>
   <div class="toolbar"><p id="count-body">Body measurement history</p><button class="btn btn-primary" id="addBodyBtn">＋ Add measurement</button></div>
-  <div class="table-wrap"><table><thead><tr><th>Date</th><th>Weight</th><th>Height (Fixed)</th><th>BMI (ICMR Status)</th><th>Waist</th><th>Blood Pressure</th><th>Heart Rate</th><th>Notes</th><th>Actions</th></tr></thead><tbody id="rows-body"></tbody></table></div>
+  <div class="table-wrap"><table><thead><tr><th>Date</th><th>Weight</th><th>Height</th><th>BMI (ICMR Status)</th><th>Waist</th><th>Blood Pressure</th><th>Heart Rate</th><th>Notes</th><th>Actions</th></tr></thead><tbody id="rows-body"></tbody></table></div>
 </section>
 
 <section class="page" id="page-sleep">
@@ -685,10 +753,20 @@ const SHIFT_KEY='gangadhar_work_shift';
 const USER_PROFILE={
   name:'Potham Gangadhar Reddy',
   birthYear:1988,
+  dob:'',
+  gender:'',
   heightCm:166.4,
   heightLabel:"5'5.5\" (166.4 cm)"
 };
-function getUserAge(){return new Date().getFullYear()-USER_PROFILE.birthYear;}
+function getUserAge(){
+  const d=USER_PROFILE.dob;
+  if(/^\d{4}-\d{2}-\d{2}$/.test(d||'')){
+    const [y,m,dd]=d.split('-').map(Number),n=new Date();let a=n.getFullYear()-y;
+    if(n.getMonth()+1<m||(n.getMonth()+1===m&&n.getDate()<dd))a--;
+    return Math.max(0,a);
+  }
+  return new Date().getFullYear()-USER_PROFILE.birthYear;
+}
 document.getElementById('ageBadge').textContent=getUserAge();
 
 const shiftSelect=document.getElementById('workShiftSelect');
@@ -725,7 +803,8 @@ const labels={
   sleep:'Sleep & Lifestyle',
   medications:'Medication / Prescription / Insulin / Supplements',
   labReports:'Medical Lab Reports',
-  journal:'Health Journal & Notes'
+  journal:'Health Journal & Notes',
+  profile:'Profile'
 };
 
 // Lab Panels Ordered by Clinical Testing Frequency (Most Frequent First)
@@ -990,14 +1069,23 @@ const schemas={
  ]},
  exercise:{title:'Exercise / Activity',fields:[
   ['date','Date','date',true],
-  ['activity','Activity type','select',true,['Walking','Resistance band exercise','Treadmill','Running','Cycling','Strength training','Yoga','Stretching','Sports','Other']],
+  ['activity','Activity type','select',true,['Walking','Treadmill','Running','Cycling','Swimming','Resistance band exercise','Strength training','Yoga','Stretching','Sports','Other']],
   ['duration','Duration (minutes)','number'],
   ['distance','Distance (km)','number'],
   ['steps','Steps','number'],
-  ['speed','Speed (km/h)','number'],
-  ['incline','Incline / Band resistance','text'],
-  ['calories','Estimated calories burned (kcal)','number'],
+  ['speed','Average speed (km/h)','number'],
+  ['incline','Incline (%)','number'],
+  ['exercisesDone','Exercises done (e.g. rows, squats, chest press)','text'],
+  ['sets','Sets','number'],
+  ['reps','Reps per set','number'],
+  ['load','Band colour / weight used (e.g. red band, 5 kg)','text'],
+  ['yogaStyle','Yoga style / practice','select',false,['Hatha','Surya Namaskar','Vinyasa / Power yoga','Pranayama / breathing','Meditation','Mixed']],
+  ['stretchArea','Body area stretched','text'],
+  ['sport','Sport','select',false,['Cricket','Badminton','Football','Tennis','Table tennis','Basketball','Volleyball','Kabaddi','Other']],
+  ['sportMode','Play type','select',false,['Casual / practice','Match / competitive']],
+  ['otherName','Activity name','text'],
   ['intensity','Intensity','select',false,['Light','Moderate','Vigorous']],
+  ['calories','Calories burned (kcal)','number'],
   ['beforeGlucose','Before-exercise glucose (mg/dL)','number'],
   ['afterGlucose','After-exercise glucose (mg/dL)','number'],
   ['notes','Notes','textarea']
@@ -1026,8 +1114,7 @@ const schemas={
  body:{title:'Body Measurement',fields:[
   ['date','Date','date',true],
   ['weight','Weight (kg)','number',true],
-  ['height','Height (Fixed: 5.5–5.6 ft)','text'],
-  ['bmi','BMI (auto-calculated from weight & 166.4 cm height)','number'],
+  ['bmi','BMI (auto-calculated from weight & your profile height)','number'],
   ['waist','Waist circumference (cm)','number'],
   ['bp','Blood pressure (e.g. 120/80)','text'],
   ['heartRate','Resting heart rate (bpm)','number'],
@@ -1076,11 +1163,12 @@ const schemas={
 };
 
 let db=loadDB(),currentPage='dashboard',activeLabPanelId=LAB_PANELS[0].id,chartFilter='ALL',editingId=null;
+syncProfile();
 
 function loadDB(){
   try{
     const raw=JSON.parse(localStorage.getItem(STORE));
-    const base={diabetes:[],exercise:[],food:[],body:[],sleep:[],medications:[],labReports:[],journal:[]};
+    const base={diabetes:[],exercise:[],food:[],body:[],sleep:[],medications:[],labReports:[],journal:[],profile:[]};
     if(!raw||typeof raw!=='object')return base;
     const merged={...base,...raw};
     if(Array.isArray(raw.medical)&&raw.medical.length){
@@ -1116,9 +1204,10 @@ function loadDB(){
         const canonTest=canonicalLabTestName(r.test,pObj.id);
         return {...r,panelId:pObj.id,panel:pObj.name,test:canonTest};
       });
+    if(!Array.isArray(merged.profile))merged.profile=[];
     return merged;
   }catch(e){
-    return {diabetes:[],exercise:[],food:[],body:[],sleep:[],medications:[],labReports:[],journal:[]};
+    return {diabetes:[],exercise:[],food:[],body:[],sleep:[],medications:[],labReports:[],journal:[],profile:[]};
   }
 }
 function saveDB(){localStorage.setItem(STORE,JSON.stringify(db));}
@@ -1130,7 +1219,6 @@ function applyTheme(t){
   localStorage.setItem(THEME_KEY,t);
   const isDark=t==='dark';
   document.getElementById('themeIcon').textContent=isDark?'☀️':'🌙';
-  document.getElementById('themeText').textContent=isDark?'Light Mode':'Dark Mode';
   document.getElementById('metaTheme').setAttribute('content',isDark?'#0b1120':'#f4f7fb');
 }
 document.getElementById('themeToggle').addEventListener('click',()=>{
@@ -1245,7 +1333,7 @@ function setYears(){
   if(years.includes(old))sel.value=old;else sel.value='all';
 }
 
-function render(){setYears();renderDashboard();renderTables();renderLabReportsView();}
+function render(){setYears();renderDashboard();renderTables();renderLabReportsView();if(window.renderCalCircle)renderCalCircle();if(window.renderProfileCard)renderProfileCard();}
 
 function renderDashboard(){
  const d=records('diabetes'),e=records('exercise'),f=records('food'),b=records('body'),s=records('sleep'),lr=records('labReports'),md=records('medications');
@@ -1271,11 +1359,9 @@ function renderDashboard(){
 
  const stats=[
    ['Latest glucose',latestGlucoseHtml,latestSub,'♥'],
-   ['Latest HbA1c',latestHbHtml,hbSub,'▤'],
-   ['Exercise time',sum(e,'duration')+' min',`${e.length} logged · ICMR goal: 150m/wk`,'⌁'],
-   ['Food energy',sum(f,'calories').toLocaleString()+' kcal',`${f.length} logged item${f.length===1?'':'s'}`,'♧']
+   ['Latest HbA1c',latestHbHtml,hbSub,'▤']
  ];
- document.getElementById('stats').innerHTML=stats.map(a=>`<div class="stat"><div class="stat-top"><span>${a[0]}</span><span class="stat-icon">${a[3]}</span></div><div class="stat-value">${a[1]}</div><div class="stat-sub">${a[2]}</div></div>`).join('');
+ document.getElementById('stats').innerHTML=stats.map(a=>`<div class="stat compact"><div class="stat-top"><span>${a[0]}</span><span class="stat-icon">${a[3]}</span></div><div class="stat-value">${a[1]}</div><div class="stat-sub">${a[2]}</div></div>`).join('');
 
  const filteredChart=chartFilter==='ALL'?chartPool:chartPool.filter(x=>x.type===chartFilter);
  document.getElementById('glucoseCount').textContent=`${filteredChart.length} reading${filteredChart.length===1?'':'s'}`;
@@ -1343,7 +1429,7 @@ function renderDashboard(){
      <span class="quick-count">${x[4]}</span>
    </div>`).join('');
 
- const all=Object.entries(labels).filter(([k])=>k!=='dashboard').flatMap(([k])=>(db[k]||[]).map(x=>{
+ const all=Object.entries(labels).filter(([k])=>k!=='dashboard'&&k!=='profile').flatMap(([k])=>(db[k]||[]).map(x=>{
    let detail='';
    if(k==='diabetes'){
      const st=getGlucoseStatus(x.type,x.value,x.unit);
@@ -1399,12 +1485,11 @@ function renderTables(){
     <td><strong>${fmtDateDMY(x.date)}</strong></td>
     <td>${val(x,'activity')}</td>
     <td>${val(x,'duration',' min')}</td>
-    <td>${val(x,'distance',' km')}</td>
-    <td>${val(x,'steps')}</td>
-    <td>${val(x,'calories',' kcal')}</td>
+    <td>${exDetails(x)}</td>
+    <td>${kcalCell(x)}</td>
     <td>${val(x,'notes')}</td>
     <td>${actionCell('exercise',x.id)}</td>
-  </tr>`).join(''):'<tr><td colspan="8" class="empty">No exercise entries for this period.</td></tr>';
+  </tr>`).join(''):'<tr><td colspan="7" class="empty">No exercise entries for this period.</td></tr>';
 
   const fArr=records('food');
   document.getElementById('count-food').textContent=`${fArr.length} record${fArr.length===1?'':'s'} in selected period`;
@@ -1619,7 +1704,7 @@ function go(page){
   currentPage=page;
   document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));
   document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id==='page-'+page));
-  document.getElementById('pageTitle').textContent=labels[page];
+  document.getElementById('pageTitle').textContent=labels[page];const mt=document.getElementById('mnavTitle');if(mt)mt.textContent=labels[page];document.body.classList.remove('nav-open');
   document.getElementById('addBtn').style.display=page==='dashboard'?'inline-flex':'none';
   if(page==='labReports')renderLabReportsView();
 }
@@ -2767,17 +2852,19 @@ const tabSheetMap={
   'Medication / Prescription / Ins':'medications',
   'Meds & Prescriptions':'medications',
   'Medical Lab Reports':'labReports',
-  'Health Journal & Notes':'journal'
+  'Health Journal & Notes':'journal',
+  'Profile':'profile'
 };
 
 const exportHeaders={
   diabetes:[['date','Date'],['time','Time'],['type','Reading Type'],['value','Result'],['unit','Unit'],['mealTiming','Meal Timing / Context'],['medication','Medication / Dose Taken'],['symptoms','Symptoms'],['notes','Notes']],
-  exercise:[['date','Date'],['activity','Activity Type'],['duration','Duration (min)'],['distance','Distance (km)'],['steps','Steps'],['speed','Speed (km/h)'],['incline','Incline / Band Resistance'],['calories','Calories (kcal)'],['intensity','Intensity'],['beforeGlucose','Before Glucose'],['afterGlucose','After Glucose'],['notes','Notes']],
+  exercise:[['date','Date'],['activity','Activity Type'],['duration','Duration (min)'],['distance','Distance (km)'],['steps','Steps'],['speed','Speed (km/h)'],['incline','Incline (%)'],['exercisesDone','Exercises Done'],['sets','Sets'],['reps','Reps'],['load','Band / Weight Used'],['yogaStyle','Yoga Style'],['stretchArea','Stretch Area'],['sport','Sport'],['sportMode','Play Type'],['otherName','Activity Name'],['calories','Calories (kcal)'],['caloriesEst','Calories Estimated (1=yes)'],['intensity','Intensity'],['beforeGlucose','Before Glucose'],['afterGlucose','After Glucose'],['notes','Notes']],
   food:[['date','Date'],['time','Time'],['mealType','Meal Type'],['food','Food Item(s)'],['quantity','Quantity / Portion'],['weightType','Weight Basis'],['calories','Calories (kcal)'],['carbs','Carbs (g)'],['protein','Protein (g)'],['fat','Fat (g)'],['fibre','Fibre (g)'],['sugar','Sugar (g)'],['sodium','Sodium (mg)'],['calcium','Calcium (mg)'],['iron','Iron (mg)'],['potassium','Potassium (mg)'],['oil','Oil / Ghee'],['preparation','Preparation'],['notes','Notes']],
   body:[['date','Date'],['weight','Weight (kg)'],['height','Height (Fixed)'],['bmi','BMI'],['waist','Waist (cm)'],['bp','Blood Pressure'],['heartRate','Resting HR (bpm)'],['bodyFat','Body Fat (%)'],['notes','Notes']],
   sleep:[['date','Date'],['sleepStart','Sleep Start'],['wakeTime','Wake-up Time'],['duration','Duration (hrs)'],['water','Water (ml)'],['stress','Stress (1-10)'],['energy','Energy (1-10)'],['shift','Shift'],['symptoms','Symptoms'],['notes','Notes']],
   medications:[['date','Date'],['medCategory','Category'],['medicine','Medicine / Insulin / Supplement'],['dosage','Dosage'],['schedule','Schedule / Timing'],['provider','Doctor / Clinic'],['notes','Notes']],
   labReports:[['date','Date'],['panel','Panel / Category'],['test','Test Name'],['result','Result'],['unit','Unit'],['range','Bio. Ref. Interval'],['provider','Lab / Doctor'],['notes','Notes']],
+  profile:[['date','Date'],['dob','Date of Birth'],['gender','Gender'],['heightCm','Height (cm)']],
   journal:[['date','Date'],['category','Category'],['title','Title'],['observation','Observation / Summary'],['reference','Reference URL'],['notes','Notes']]
 };
 
@@ -2795,13 +2882,13 @@ function xmlEsc(s){
 }
 
 function exportExcel(onlyKeys=null){
-  const keys=onlyKeys||['diabetes','exercise','food','body','sleep','medications','labReports','journal'];
+  const keys=onlyKeys||['diabetes','exercise','food','body','sleep','medications','labReports','journal','profile'];
   const year=selected();
   const fileName=`Gangadhars_Diabetic_Journal_${onlyKeys&&onlyKeys.length===1?labels[onlyKeys[0]].replace(/[^a-z0-9]/gi,'_'):'All_Data'}_${year||'All_Years'}.xlsx`;
 
   const sheetsList=keys.map(key=>{
     const cols=exportHeaders[key];
-    const rows=records(key);
+    const rows=key==='profile'?(db.profile||[]):records(key);
     const aoa=[
       [`GANGADHAR'S DIABETIC JOURNAL — ${labels[key].toUpperCase()}`],
       [`Generated on ${new Date().toLocaleDateString('en-IN')} · Shift: ${getShiftLabel()} · Period: ${year||'All Years'} · Records: ${rows.length}`],
@@ -2811,6 +2898,7 @@ function exportExcel(onlyKeys=null){
     rows.forEach(r=>{
       aoa.push(cols.map(([k])=>{
         if(k==='date')return fmtDateDMY(r.date);
+        if(k==='dob')return r.dob?fmtDateDMY(r.dob):'';
         if(k==='height'&&key==='body')return USER_PROFILE.heightLabel;
         if(k==='duration'&&key==='sleep')return r.duration||calcSleepHours(r.sleepStart,r.wakeTime)||'';
         return r[k]??'';
@@ -2992,6 +3080,12 @@ document.getElementById('importFile').addEventListener('change',async e=>{
             const pObj=getPanelByIdOrName(obj.panelId||obj.panel||obj.test);
             obj.panelId=pObj.id;obj.panel=pObj.name;
           }
+          if(key==='profile'){
+            obj.dob=obj.dob?parseImportedDate(obj.dob):'';
+            const cur=(db.profile||[]).slice(-1)[0];
+            if(!cur||(obj.date||'')>=(cur.date||'')){db.profile=[obj];syncProfile();importedCount++;}
+            continue;
+          }
           const sig=`${obj.date}|${obj.time||''}|${obj.value||obj.food||obj.activity||obj.test||obj.medicine||obj.title||obj.weight||''}|${obj.panelId||''}|${obj.result||''}`;
           if(!existing.has(sig)){db[key].push(obj);existing.add(sig);importedCount++;}
         }
@@ -3051,6 +3145,266 @@ document.getElementById('choosePdfBtn').addEventListener('click',()=>{
   window.print();
   setTimeout(()=>sec.classList.remove('print-target'),500);
 });
+
+// ================= PROFILE · EXERCISE ESTIMATES · LAB UPLOAD · CALORIE CIRCLE · MOBILE NAV =================
+const $q=id=>document.getElementById(id);
+const todayISO_=()=>{const d=new Date();return new Date(d.getTime()-d.getTimezoneOffset()*60000).toISOString().slice(0,10)};
+
+/* ---------- Profile (DOB / gender / height saved once) ---------- */
+function cmToLabel(cm){const tin=cm/2.54,ft=Math.floor(tin/12),inch=Math.round((tin-ft*12)*10)/10;return `${ft}'${inch}" (${cm} cm)`}
+function syncProfile(){
+  const p=(db.profile||[]).slice(-1)[0];
+  if(p){
+    USER_PROFILE.dob=p.dob||'';USER_PROFILE.gender=p.gender||'';
+    const h=parseFloat(p.heightCm);if(h>50&&h<260){USER_PROFILE.heightCm=h;USER_PROFILE.heightLabel=cmToLabel(h)}
+  }else{
+    try{const o=JSON.parse(localStorage.getItem('gj_energy_profile')||'{}');if(o.gender==='male'||o.gender==='female')USER_PROFILE.gender=o.gender}catch(e){}
+  }
+  const b=document.getElementById('ageBadge');if(b)b.textContent=getUserAge();
+}
+window.renderProfileCard=function(){
+  if(!$q('pfDob'))return;
+  const a=document.activeElement;if(a&&['pfDob','pfGender','pfHeight'].includes(a.id))return;
+  $q('pfDob').value=USER_PROFILE.dob||'';$q('pfGender').value=USER_PROFILE.gender||'';
+  $q('pfHeight').value=USER_PROFILE.heightCm||'';
+  $q('pfAge').textContent=`Age ${getUserAge()} yrs`;
+  let note='Age goes up by one automatically on your birthday. Weight changes are logged separately below.';
+  if(!USER_PROFILE.dob)note='Enter your date of birth for an exact age (until then the app assumes birth year '+USER_PROFILE.birthYear+').';
+  $q('pfNote').textContent=note;
+};
+$q('pfSave').addEventListener('click',()=>{
+  const dob=$q('pfDob').value,gender=$q('pfGender').value,h=parseFloat($q('pfHeight').value);
+  if(dob&&(dob>todayISO_()||dob<'1900-01-01')){$q('pfNote').textContent='⚠ Please enter a valid date of birth.';return}
+  if(!(h>=100&&h<=230)){$q('pfNote').textContent='⚠ Height should be between 100 and 230 cm.';return}
+  db.profile=[{id:Date.now(),date:todayISO_(),dob,gender,heightCm:String(h)}];
+  saveDB();syncProfile();render();
+  $q('pfNote').textContent='✓ Profile saved. Age, BMI and maintenance kcal now use these details.';
+});
+
+/* ---------- Exercise: MET-based burn estimate ---------- */
+function bodyWeightOn(d){
+  const w=(db.body||[]).filter(x=>Number(x.weight)>0&&x.date).sort((a,b)=>a.date<b.date?-1:1);
+  if(!w.length)return null;
+  const before=w.filter(x=>x.date<=d);return Number((before.length?before[before.length-1]:w[0]).weight);
+}
+function metFor(x){
+  const i=x.intensity==='Light'?0:x.intensity==='Vigorous'?2:1,pick=a=>a[i];
+  let sp=parseFloat(x.speed);const dur=parseFloat(x.duration),dist=parseFloat(x.distance);
+  if(!(sp>0)&&dist>0&&dur>0)sp=dist/(dur/60);
+  switch(x.activity){
+    case 'Walking':case 'Treadmill':case 'Running':{
+      if(sp>0){const v=sp*1000/60,g=(parseFloat(x.incline)||0)/100,run=sp>=7.5||(x.activity==='Running'&&sp>=6.4);
+        return Math.max(1.5,(run?(0.2*v+0.9*v*g+3.5):(0.1*v+1.8*v*g+3.5))/3.5)}
+      return x.activity==='Running'?pick([7,9,11.5]):x.activity==='Treadmill'?pick([2.8,3.8,5.5]):pick([2.8,3.8,5]);}
+    case 'Cycling':if(sp>0)return sp<16?4:sp<19?6.8:sp<22?8:sp<26?10:12;return pick([4,6.8,10]);
+    case 'Swimming':return pick([4.5,6,9.8]);
+    case 'Resistance band exercise':return pick([2.8,3.5,5]);
+    case 'Strength training':return pick([3.5,5,6]);
+    case 'Yoga':{const s=x.yogaStyle||'';if(/Pranayama|Meditation/.test(s))return 1.5;if(/Surya/.test(s))return 3.3;if(/Vinyasa|Power/.test(s))return 4;return pick([2,2.5,3.3]);}
+    case 'Stretching':return 2.3;
+    case 'Sports':{const m={Cricket:[4,4.8,5.5],Badminton:[4.5,5.5,7],Football:[6,7,10],Tennis:[5,7,8],'Table tennis':[3,4,5],Basketball:[4.5,6.5,8],Volleyball:[3,3.5,4],Kabaddi:[5,7,8.5]}[x.sport]||[4,5,7];
+      return pick(m)+(/Match/.test(x.sportMode||'')?1:0);}
+    default:return pick([3,4.5,7]);
+  }
+}
+// Net of resting metabolism (MET-1) because maintenance kcal already covers resting burn
+function estimateKcal(x,wt){const dur=parseFloat(x.duration);if(!(dur>0)||!(wt>0))return null;return Math.max(0,Math.round((metFor(x)-1)*wt*dur/60))}
+function exKcal(x){
+  const c=Number(x.calories);
+  if(x.calories!==undefined&&x.calories!==''&&Number.isFinite(c))return {kcal:c,est:x.caloriesEst==='1'||x.caloriesEst===1};
+  const e=estimateKcal(x,bodyWeightOn(x.date||todayISO_()));
+  return e==null?{kcal:0,est:false}:{kcal:e,est:true};
+}
+function kcalCell(x){const r=exKcal(x);return r.kcal?`${Math.round(r.kcal)} kcal${r.est?' <span class="est-tag">est.</span>':''}`:'—'}
+function exDetails(x){
+  const p=[];
+  if(x.distance)p.push(x.distance+' km');
+  if(x.steps)p.push(Number(x.steps).toLocaleString('en-IN')+' steps');
+  if(x.speed)p.push(x.speed+' km/h');
+  if(x.incline)p.push('incline '+x.incline+(isNaN(x.incline)?'':'%'));
+  if(x.sets||x.reps)p.push([x.sets&&x.sets+' sets',x.reps&&x.reps+' reps'].filter(Boolean).join(' × '));
+  if(x.load)p.push(x.load);if(x.exercisesDone)p.push(x.exercisesDone);
+  if(x.yogaStyle)p.push(x.yogaStyle);if(x.stretchArea)p.push(x.stretchArea);
+  if(x.sport)p.push(x.sport+(x.sportMode?' ('+(/Match/.test(x.sportMode)?'match':'casual')+')':''));
+  if(x.otherName)p.push(x.otherName);
+  return p.length?esc(p.join(' · ')):'—';
+}
+const EX_FIELD_MAP={
+  distance:['Walking','Treadmill','Running','Cycling','Swimming'],
+  steps:['Walking','Treadmill'],
+  speed:['Walking','Treadmill','Running','Cycling'],
+  incline:['Treadmill'],
+  exercisesDone:['Resistance band exercise','Strength training'],
+  sets:['Resistance band exercise','Strength training'],
+  reps:['Resistance band exercise','Strength training'],
+  load:['Resistance band exercise','Strength training'],
+  yogaStyle:['Yoga'],stretchArea:['Stretching'],
+  sport:['Sports'],sportMode:['Sports'],otherName:['Other']
+};
+function setupExerciseForm(existing){
+  const wrap=$q('formFields'),act=wrap.querySelector('[name="activity"]'),cal=wrap.querySelector('[name="calories"]');
+  if(!act||!cal)return;
+  const ac=new AbortController();wrap._exAbort=ac;const sig={signal:ac.signal};
+  const fld=n=>wrap.querySelector(`[name="${n}"]`),box=n=>{const e=fld(n);return e&&e.closest('.field')};
+  const hid=document.createElement('input');hid.type='hidden';hid.name='caloriesEst';hid.value=existing&&existing.caloriesEst==='1'?'1':'';wrap.appendChild(hid);
+  cal.placeholder='Leave empty to auto-estimate';
+  cal.dataset.auto=existing?(existing.caloriesEst==='1'||!existing.calories?'1':'0'):'1';
+  const hint=document.createElement('div');hint.className='ex-hint';cal.closest('.field').appendChild(hint);
+  const inten=fld('intensity');if(inten&&!existing)inten.value='Moderate';
+  const spd=fld('speed');if(spd)spd.dataset.auto=existing&&existing.speed?'0':'1';
+  function visibility(){
+    Object.entries(EX_FIELD_MAP).forEach(([n,list])=>{const b=box(n),e=fld(n);if(!b)return;const show=list.includes(act.value);b.style.display=show?'':'none';e.disabled=!show});
+  }
+  function read(){const o={activity:act.value};['duration','distance','speed','incline','intensity','sport','sportMode','yogaStyle'].forEach(n=>{const e=fld(n);if(e&&!e.disabled)o[n]=e.value});return o}
+  function recalc(){
+    const dur=parseFloat(fld('duration').value),dist=parseFloat((fld('distance')||{}).value);
+    if(spd&&!spd.disabled&&spd.dataset.auto!=='0'){spd.value=(dur>0&&dist>0)?Math.round(dist/(dur/60)*10)/10:''}
+    const date=fld('date').value||todayISO_(),wt=bodyWeightOn(date),e=estimateKcal(read(),wt);
+    if(cal.dataset.auto!=='0'){cal.value=e==null?'':e;hid.value=e==null?'':'1'}
+    else hid.value='';
+    hint.textContent=wt?(e==null?'Enter duration to see an estimate.':(cal.dataset.auto!=='0'?`≈ ${e} kcal estimated (activity × your ${wt} kg weight, extra over resting). Type a number to override.`:`Your value is used. Estimate would be ≈ ${e} kcal.`)):'Add your weight in Body Measurements to enable the automatic estimate.';
+  }
+  act.addEventListener('change',()=>{visibility();recalc()},sig);
+  wrap.addEventListener('input',ev=>{
+    if(ev.target===cal){cal.dataset.auto=cal.value===''?'1':'0'}
+    else if(ev.target===spd){spd.dataset.auto=spd.value===''?'1':'0'}
+    recalc();
+  },sig);
+  wrap.addEventListener('change',recalc,sig);
+  visibility();recalc();
+}
+
+/* ---------- Diabetes test: upload lab report (PDF / Word / photo) ---------- */
+function parseDiabetesFromText(txt,fileName){
+  const norm=String(txt||'').replace(/\s+/g,' ');const out=[];
+  const rules=[
+    {type:'HbA1c',unit:'%',lo:3,hi:20,rx:/(?:HB\s?A1C|GLYCATED\s*HA?EMOGLOBIN|GLYCOSYLATED\s*HA?EMOGLOBIN|GLYCO\s*HB)[^0-9]{0,40}(\d{1,2}(?:\.\d+)?)/i},
+    {type:'FBS',unit:'mg/dL',lo:30,hi:600,rx:/(?:FASTING\s*(?:PLASMA\s*|BLOOD\s*|SERUM\s*)?(?:GLUCOSE|SUGAR)|(?:GLUCOSE|BLOOD\s*SUGAR|PLASMA\s*GLUCOSE)\s*[-,(:]*\s*(?:FASTING|\(?F\)?\b)|\bFBS\b|\bFBG\b|\bFPG\b)[^0-9]{0,40}(\d{2,3}(?:\.\d+)?)/i},
+    {type:'PPBS',unit:'mg/dL',lo:30,hi:700,rx:/(?:POST\s*-?\s*PRANDIAL(?:\s*(?:PLASMA|BLOOD))?\s*(?:GLUCOSE|SUGAR)?|\bPPBS\b|\bPP\s*BLOOD\s*SUGAR|2\s*H(?:OU)?RS?\s*POST[A-Z\s-]*(?:GLUCOSE|SUGAR)?)[^0-9]{0,50}(\d{2,3}(?:\.\d+)?)/i},
+    {type:'RBS',unit:'mg/dL',lo:30,hi:700,rx:/(?:RANDOM\s*(?:PLASMA\s*|BLOOD\s*)?(?:GLUCOSE|SUGAR)|\bRBS\b)[^0-9]{0,40}(\d{2,3}(?:\.\d+)?)/i}
+  ];
+  rules.forEach(r=>{const m=norm.match(r.rx);if(m){const v=parseFloat(m[1]);if(v>=r.lo&&v<=r.hi)out.push({type:r.type,value:String(v),unit:r.unit})}});
+  let date='';try{date=parseReportDateFromText(txt,fileName)||''}catch(e){}
+  let provider='';try{provider=parseLabAndDoctorFromText(txt)||''}catch(e){}
+  return {readings:out,date,provider};
+}
+let dbu={readings:[],sel:0,date:'',provider:'',file:''};
+function dbuFill(i){
+  const wrap=$q('formFields'),r=dbu.readings[dbu.sel=i];if(!r)return;
+  const set=(n,v)=>{const e=wrap.querySelector(`[name="${n}"]`);if(!e)return;
+    if(e.tagName==='SELECT'){if([...e.options].some(o=>o.value===v))e.value=v}else e.value=v};
+  set('type',r.type);set('value',r.value);set('unit',r.unit);
+  if(dbu.date)set('date',dbu.date);
+  set('mealTiming',r.type==='FBS'?'Fasting (8+ hrs after waking)':r.type==='PPBS'?'After meal (1–2 hrs)':'');
+  const nt=wrap.querySelector('[name="notes"]');
+  if(nt)nt.value=`From lab report "${dbu.file}"${dbu.provider?' · '+dbu.provider:''}`;
+  dbuChips();
+}
+function dbuChips(){
+  const el=$q('dbuFound');if(!el)return;
+  const n=dbu.readings.length;
+  el.innerHTML=n?`<div class="dbu-chips">${dbu.readings.map((r,i)=>`<button type="button" class="dbu-chip ${i===dbu.sel?'on':''}" data-i="${i}">${r.type} ${r.value} ${r.unit}</button>`).join('')}</div>`+
+   (n>1?`<label class="dbu-extra"><input type="checkbox" id="dbuExtras" checked> Also save the other ${n-1} reading${n>2?'s':''} from this report as separate entries</label>`:''):'';
+}
+function setupDiabetesUpload(){
+  const wrap=$q('formFields');if(wrap.querySelector('.dbu'))return;
+  dbu={readings:[],sel:0,date:'',provider:'',file:''};
+  wrap.insertAdjacentHTML('afterbegin',`<div class="field full dbu"><label class="dbu-drop" for="dbuFile"><span class="dbu-ic">📄</span><span><b>Upload Lab Report (PDF, Word .docx/.doc, or Photo)</b><small>Reads glucose / HbA1c values and fills this form for you · the file is not saved</small></span></label><input type="file" id="dbuFile" accept=".pdf,.doc,.docx,image/*" style="display:none"><div class="dbu-status" id="dbuStatus"></div><div id="dbuFound"></div></div>`);
+  $q('dbuFile').addEventListener('change',async e=>{
+    const f=e.target.files[0];if(!f)return;const st=$q('dbuStatus');st.className='dbu-status';st.textContent=`⏳ Reading "${f.name}"…`;
+    try{
+      const txt=await extractRawTextFromFile(f,m=>{st.textContent='⏳ '+m});
+      const p=parseDiabetesFromText(txt,f.name);dbu={readings:p.readings,sel:0,date:p.date,provider:p.provider,file:f.name};
+      if(!p.readings.length){
+        st.className='dbu-status warn';
+        st.textContent=/\.doc$/i.test(f.name)?'Couldn’t read values from this older .doc file. Save it as .docx or PDF (or take a photo) and try again.':'No glucose or HbA1c values found. Try a clearer scan or enter the value manually.';
+      }else{st.className='dbu-status ok';st.textContent=`✓ Found ${p.readings.length} reading${p.readings.length>1?'s':''}${p.date?' dated '+fmtDateDMY(p.date):''}. Please check the values below before saving.`;dbuFill(0)}
+    }catch(err){st.className='dbu-status warn';st.textContent='Could not read that file. You can still enter the value manually.'}
+    e.target.value='';
+  });
+  $q('dbuFound').addEventListener('click',e=>{const b=e.target.closest('.dbu-chip');if(b)dbuFill(+b.dataset.i)});
+}
+// save the extra readings from the same report (runs before the normal save handler)
+$q('entryForm').addEventListener('submit',e=>{
+  if(e.target.dataset.targetSchema!=='diabetes'||editingId)return;
+  const cb=$q('dbuExtras');if(!cb||!cb.checked||dbu.readings.length<2)return;
+  const fd=new FormData(e.target);
+  dbu.readings.forEach((r,i)=>{if(i===dbu.sel)return;
+    db.diabetes.push({id:Date.now()+i+1,createdAt:new Date().toISOString(),date:fd.get('date'),time:fd.get('time')||'',type:r.type,value:r.value,unit:r.unit,
+      mealTiming:r.type==='FBS'?'Fasting (8+ hrs after waking)':r.type==='PPBS'?'After meal (1–2 hrs)':'',notes:`From lab report "${dbu.file}"${dbu.provider?' · '+dbu.provider:''}`})});
+},true);
+
+/* ---------- Hook the entry modal ---------- */
+const _openModalBase=openModal;
+openModal=function(key,id=null,prefill=null){
+  { const w0=$q('formFields'); if(w0&&w0._exAbort){w0._exAbort.abort();w0._exAbort=null} }
+  _openModalBase(key,id,prefill);
+  const existing=id?(db[key]||[]).find(x=>x.id===id):null;
+  if(key==='exercise')setupExerciseForm(existing);
+  if(key==='diabetes'&&!existing)setupDiabetesUpload();
+};
+
+/* ---------- Calorie circle (dashboard) ---------- */
+(function(){
+  let day=todayISO_();
+  const fmt=n=>Math.round(n).toLocaleString('en-IN');
+  const isoOf=d=>new Date(d.getTime()-d.getTimezoneOffset()*60000).toISOString().slice(0,10);
+  function dayLabel(){const t=todayISO_();if(day===t)return 'Today';if(day===isoOf(new Date(Date.now()-864e5)))return 'Yesterday';const [Y,M,D]=day.split('-');return D+'/'+M+'/'+Y}
+  function calc(){
+    const f=(db.food||[]).filter(x=>x.date===day),num=(a,k)=>a.reduce((s,x)=>s+(Number(x[k])||0),0);
+    const eaten=num(f,'calories'),carbs=num(f,'carbs'),prot=num(f,'protein'),fib=num(f,'fibre');
+    let act=0,est=false,n=0;(db.exercise||[]).filter(x=>x.date===day).forEach(x=>{const r=exKcal(x);act+=r.kcal;if(r.est&&r.kcal)est=true;n++});
+    const wt=bodyWeightOn(day),h=USER_PROFILE.heightCm,age=getUserAge(),male=USER_PROFILE.gender!=='female';
+    const bmr=wt?10*wt+6.25*h-5*age+(male?5:-161):null,maint=bmr?bmr*1.2:null,burnt=maint?maint+act:null;
+    return {eaten,carbs,prot,fib,act,est,n,wt,bmr,maint,burnt,age,net:burnt?eaten-burnt:null};
+  }
+  window.renderCalCircle=function(){
+    const el=$q('calCard');if(!el)return;
+    const c=calc(),R1=68,R2=51,C1=2*Math.PI*R1,C2=2*Math.PI*R2,TEAL='#14b8a6',BLUE='#3b82f6',ORANGE='#f97316';
+    let outer='',inner='';
+    outer+=`<circle cx="80" cy="80" r="${R1}" fill="none" stroke="var(--line)" stroke-width="12"/>`;
+    inner+=`<circle cx="80" cy="80" r="${R2}" fill="none" stroke="var(--line)" stroke-width="12"/>`;
+    let center,label;
+    if(c.burnt){
+      const mL=c.maint/c.burnt*C1,aL=c.act/c.burnt*C1;
+      outer+=`<circle cx="80" cy="80" r="${R1}" fill="none" stroke="${BLUE}" stroke-width="12" stroke-dasharray="${Math.max(0,mL-(aL>0?2:0))} ${C1}"/>`;
+      if(aL>0)outer+=`<circle cx="80" cy="80" r="${R1}" fill="none" stroke="${ORANGE}" stroke-width="12" stroke-dasharray="${aL} ${C1}" stroke-dashoffset="${-mL}"/>`;
+      const fr=c.eaten/c.burnt,col=fr>1.1?'#ef4444':fr>1?'#f59e0b':TEAL;
+      if(c.eaten>0)inner+=`<circle cx="80" cy="80" r="${R2}" fill="none" stroke="${col}" stroke-width="12" stroke-linecap="round" stroke-dasharray="${Math.max(1,Math.min(1,fr)*C2)} ${C2}"/>`;
+      const left=c.burnt-c.eaten;center=fmt(Math.abs(left));label=left>=0?'kcal left':'kcal over';
+    }else{
+      if(c.eaten>0)inner+=`<circle cx="80" cy="80" r="${R2}" fill="none" stroke="${TEAL}" stroke-width="12" stroke-linecap="round" stroke-dasharray="${C2*0.25} ${C2}"/>`;
+      center=fmt(c.eaten);label='kcal eaten';
+    }
+    const net=c.net,netTxt=net==null?'—':(net>0?'+':net<0?'−':'')+fmt(Math.abs(net))+' kcal';
+    const row=(col,n,v,sub)=>`<div class="cc-row"><span><i style="background:${col}"></i>${n}</span><b>${v}${sub||''}</b></div>`;
+    let foot='';
+    if(!c.wt)foot='Add your weight in <b>Body Measurements</b> to see maintenance kcal.';
+    else if(!USER_PROFILE.gender||!USER_PROFILE.dob)foot='Set date of birth &amp; gender in <b>Body Measurements → Profile</b> for accurate maintenance.';
+    else foot=`Maintenance = BMR ${fmt(c.bmr)} × 1.2 · ${c.age} yrs · ${c.wt} kg`;
+    el.innerHTML=`<div class="cc-head"><h3>Energy balance · kcal</h3><span class="cc-nav"><button type="button" data-d="-1" aria-label="Previous day">‹</button><b data-d="0">${dayLabel()}</b><button type="button" data-d="1" aria-label="Next day" style="visibility:${day>=todayISO_()?'hidden':'visible'}">›</button></span></div>
+    <div class="cc-body"><div class="cc-ring"><svg viewBox="0 0 160 160">${outer}${inner}</svg><div class="mid"><b>${center}</b><span>${label}</span></div></div>
+    <div class="cc-list">${row(TEAL,'Eaten',fmt(c.eaten)+' kcal')}${row(BLUE,'Maintenance',c.maint?fmt(c.maint)+' kcal':'—')}${row(ORANGE,'Activity',fmt(c.act)+' kcal',c.est?' <em class="est-tag">est.</em>':'')}${row(net==null?'#94a3b8':net>0?'#f59e0b':'#22c55e',net==null?'Net':net>0?'Surplus':'Deficit',netTxt)}</div></div>
+    <div class="cc-macros"><span><i style="background:#f59e0b"></i>Carbs <b>${Math.round(c.carbs)} g</b></span><span><i style="background:#3b82f6"></i>Protein <b>${Math.round(c.prot)} g</b></span><span><i style="background:#22c55e"></i>Fibre <b>${Math.round(c.fib)} g</b></span></div>
+    <div class="cc-foot">${foot}</div>`;
+  };
+  $q('calCard').addEventListener('click',e=>{
+    const b=e.target.closest('[data-d]');if(!b)return;const d=+b.dataset.d,t=todayISO_();
+    if(d===0)day=t;else{const nd=isoOf(new Date(new Date(day+'T12:00:00').getTime()+d*864e5));if(nd>t)return;day=nd}
+    renderCalCircle();
+  });
+})();
+
+/* ---------- Mobile: Workspace menu auto-hides into a drawer ---------- */
+(function(){
+  const close=()=>document.body.classList.remove('nav-open');
+  $q('navToggle').addEventListener('click',()=>document.body.classList.toggle('nav-open'));
+  $q('navScrim').addEventListener('click',close);
+  $q('nav').addEventListener('click',e=>{if(e.target.closest('button[data-page]'))close()});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+  window.addEventListener('resize',()=>{if(innerWidth>820)close()});
+  $q('themeToggleM').addEventListener('click',()=>$q('themeToggle').click());
+})();
 
 render();
 
@@ -3407,6 +3761,8 @@ $('cuAdd').addEventListener('click',()=>{
 window.__smartPlate={DISHES,get plate(){return plate},addDish,totals,openPlate,analyze,savePlate};
 })();
 
+
+// ================= ENERGY BALANCE RING =================
 </script>
 </body>
 </html>
